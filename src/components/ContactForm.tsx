@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useId, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import { t } from "@/i18n/t";
 import { ui } from "@/i18n/ui";
 import type { Locale } from "@/i18n/config";
@@ -18,6 +19,16 @@ const MAX = {
   volume: 120,
   message: 5000,
 } as const;
+
+// Reads ?role= and ?product= in the browser, so the contact page can be
+// prebuilt and cached instead of rendered on every visit.
+export function ContactFormFromUrl({ locale }: { locale: Locale }) {
+  const params = useSearchParams();
+  const role = roleKeys.find((key) => key === params.get("role")) ?? "buyer";
+  // Set by "Inquire about this product" in a product's details window.
+  const product = params.get("product")?.slice(0, 160);
+  return <ContactForm key={params.toString()} locale={locale} defaultRole={role} defaultProduct={product} />;
+}
 
 export function ContactForm({
   locale,

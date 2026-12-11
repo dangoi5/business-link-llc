@@ -227,36 +227,6 @@ export const starGroceryFamilies: StarGroceryFamily[] = [
     ],
   },
   {
-    slug: "khutorok-pasta",
-    name: loc("Khutorok Pasta", "Pasta Khutorok", "Pasta Khutorok"),
-    description: loc(
-      "Khutorok pasta in 800 g bags, plus 450 g and 700 g spaghetti.",
-      "Pasta Khutorok en bolsas de 800 g, más spaghetti de 450 g y 700 g.",
-      "Pasta Khutorok in buste da 800 g, più spaghetti da 450 g e 700 g.",
-    ),
-    cover: cover("khutorok-pasta"),
-    brand: "Khutorok",
-    groups: [
-      {
-        id: "pasta",
-        label: loc("Pasta", "Pasta", "Pasta"),
-        products: [
-          item("khutorok-pasta", "04_khutorok_pasta", "01", "Khutorok Vermicelli 800 g", "Fideos cabello Khutorok 800 g", "Vermicelli Khutorok 800 g"),
-          item("khutorok-pasta", "04_khutorok_pasta", "02", "Khutorok Penne “Feathers” 800 g", "Penne «Plumas» Khutorok 800 g", "Penne «Piume» Khutorok 800 g"),
-          item("khutorok-pasta", "04_khutorok_pasta", "03", "Khutorok Short Noodles 800 g", "Fideos cortos Khutorok 800 g", "Tagliolini corti Khutorok 800 g"),
-          item("khutorok-pasta", "04_khutorok_pasta", "04", "Khutorok Small Shells 800 g", "Conchitas Khutorok 800 g", "Conchigliette Khutorok 800 g"),
-          item("khutorok-pasta", "04_khutorok_pasta", "05", "Khutorok Shells 800 g", "Conchas Khutorok 800 g", "Conchiglie Khutorok 800 g"),
-          item("khutorok-pasta", "04_khutorok_pasta", "06", "Khutorok Horns 800 g", "Coditos Khutorok 800 g", "Chifferi Khutorok 800 g"),
-          item("khutorok-pasta", "04_khutorok_pasta", "07", "Khutorok Twisted Horns 800 g", "Coditos rizados Khutorok 800 g", "Chifferi rigati Khutorok 800 g"),
-          item("khutorok-pasta", "04_khutorok_pasta", "08", "Khutorok Spirals 800 g", "Espirales Khutorok 800 g", "Fusilli Khutorok 800 g"),
-          item("khutorok-pasta", "04_khutorok_pasta", "09", "Khutorok Tubes 800 g", "Tubitos Khutorok 800 g", "Tubetti Khutorok 800 g"),
-          item("khutorok-pasta", "04_khutorok_pasta", "10", "Khutorok Spaghetti 450 g", "Spaghetti Khutorok 450 g", "Spaghetti Khutorok 450 g"),
-          item("khutorok-pasta", "04_khutorok_pasta", "11", "Khutorok Spaghetti 700 g", "Spaghetti Khutorok 700 g", "Spaghetti Khutorok 700 g"),
-        ],
-      },
-    ],
-  },
-  {
     slug: "khutorok-instant-noodles",
     name: loc("Khutorok Instant Noodles", "Fideos instantáneos Khutorok", "Noodles istantanei Khutorok"),
     description: loc(
@@ -546,74 +516,6 @@ export const starGroceryFamilies: StarGroceryFamily[] = [
     ],
   },
   {
-    slug: "la-pasta-pasta",
-    name: loc("La Pasta Durum Wheat Pasta", "Pasta de trigo duro La Pasta", "Pasta di grano duro La Pasta"),
-    description: loc(
-      "La Pasta 100% durum wheat pasta in 400 g and 700–750 g packs, plus the Protein+ bronze-cut line.",
-      "Pasta La Pasta 100% trigo duro en empaques de 400 g y 700–750 g, más la línea Protein+ trefilada al bronce.",
-      "Pasta La Pasta 100% grano duro in confezioni da 400 g e 700–750 g, più la linea Protein+ trafilata al bronzo.",
-    ),
-    cover: cover("la-pasta-pasta"),
-    brand: "La Pasta",
-    groups: [
-      {
-        id: "protein",
-        label: loc("Protein+, 300 g", "Protein+, 300 g", "Protein+, 300 g"),
-        products: [
-          item("la-pasta-pasta", "10_la_pasta_pasta", "01", "La Pasta Protein+ Fusillini 300 g", "La Pasta Protein+ Fusillini 300 g", "La Pasta Protein+ Fusillini 300 g"),
-          item("la-pasta-pasta", "10_la_pasta_pasta", "02", "La Pasta Protein+ Rigatoni 300 g", "La Pasta Protein+ Rigatoni 300 g", "La Pasta Protein+ Rigatoni 300 g"),
-        ],
-      },
-      {
-        id: "400g",
-        label: loc("400 g packs", "Empaques de 400 g", "Confezioni da 400 g"),
-        products: [
-          item("la-pasta-pasta", "10_la_pasta_pasta", "03", "La Pasta Love Pasta (Hearts) 400 g", "La Pasta Love Pasta (corazones) 400 g", "La Pasta Love Pasta (cuori) 400 g"),
-          item("la-pasta-pasta", "10_la_pasta_pasta", "04", "La Pasta Conchiglie 400 g", "La Pasta Conchiglie 400 g", "La Pasta Conchiglie 400 g"),
-          item("la-pasta-pasta", "10_la_pasta_pasta", "05", "La Pasta Fusilli 400 g", "La Pasta Fusilli 400 g", "La Pasta Fusilli 400 g"),
-          item("la-pasta-pasta", "10_la_pasta_pasta", "06", "La Pasta Stortelli 400 g", "La Pasta Stortelli 400 g", "La Pasta Stortelli 400 g"),
-          item("la-pasta-pasta", "10_la_pasta_pasta", "07", "La Pasta Penne Rigate 400 g", "La Pasta Penne Rigate 400 g", "La Pasta Penne Rigate 400 g"),
-          item("la-pasta-pasta", "10_la_pasta_pasta", "08", "La Pasta Vermicelli 400 g", "La Pasta Vermicelli 400 g", "La Pasta Vermicelli 400 g"),
-        ],
-      },
-      {
-        id: "large",
-        label: loc("700–750 g packs", "Empaques de 700–750 g", "Confezioni da 700–750 g"),
-        products: [
-          item("la-pasta-pasta", "10_la_pasta_pasta", "09", "La Pasta Spaghetti 700 g", "La Pasta Spaghetti 700 g", "La Pasta Spaghetti 700 g"),
-          item("la-pasta-pasta", "10_la_pasta_pasta", "10", "La Pasta Fusilli 750 g", "La Pasta Fusilli 750 g", "La Pasta Fusilli 750 g"),
-          item("la-pasta-pasta", "10_la_pasta_pasta", "11", "La Pasta Penne Rigate 750 g", "La Pasta Penne Rigate 750 g", "La Pasta Penne Rigate 750 g"),
-          item("la-pasta-pasta", "10_la_pasta_pasta", "12", "La Pasta Stortelli 750 g", "La Pasta Stortelli 750 g", "La Pasta Stortelli 750 g"),
-          item("la-pasta-pasta", "10_la_pasta_pasta", "13", "La Pasta Vermicelli 750 g", "La Pasta Vermicelli 750 g", "La Pasta Vermicelli 750 g"),
-          item("la-pasta-pasta", "10_la_pasta_pasta", "14", "La Pasta Conchiglie 750 g", "La Pasta Conchiglie 750 g", "La Pasta Conchiglie 750 g"),
-        ],
-      },
-    ],
-  },
-  {
-    slug: "la-pasta-perfetto",
-    name: loc("La Pasta Perfetto", "La Pasta Perfetto", "La Pasta Perfetto"),
-    description: loc(
-      "Perfetto by La Pasta: semola di grano duro specialty shapes in 400 g packs.",
-      "Perfetto de La Pasta: formatos especiales de sémola de trigo duro en empaques de 400 g.",
-      "Perfetto di La Pasta: formati speciali di semola di grano duro in confezioni da 400 g.",
-    ),
-    cover: cover("la-pasta-perfetto"),
-    brand: "La Pasta",
-    groups: [
-      {
-        id: "perfetto",
-        label: loc("Perfetto, 400 g", "Perfetto, 400 g", "Perfetto, 400 g"),
-        products: [
-          item("la-pasta-perfetto", "11_la_pasta_perfetto", "01", "La Pasta Perfetto Lumache Rigate No. 728 400 g", "La Pasta Perfetto Lumache Rigate n.º 728 400 g", "La Pasta Perfetto Lumache Rigate n. 728 400 g"),
-          item("la-pasta-perfetto", "11_la_pasta_perfetto", "02", "La Pasta Perfetto Stortelli No. 929/35 400 g", "La Pasta Perfetto Stortelli n.º 929/35 400 g", "La Pasta Perfetto Stortelli n. 929/35 400 g"),
-          item("la-pasta-perfetto", "11_la_pasta_perfetto", "03", "La Pasta Perfetto Rigatoni No. 626 400 g", "La Pasta Perfetto Rigatoni n.º 626 400 g", "La Pasta Perfetto Rigatoni n. 626 400 g"),
-          item("la-pasta-perfetto", "11_la_pasta_perfetto", "04", "La Pasta Perfetto Fusillini No. 766 400 g", "La Pasta Perfetto Fusillini n.º 766 400 g", "La Pasta Perfetto Fusillini n. 766 400 g"),
-        ],
-      },
-    ],
-  },
-  {
     slug: "la-pasta-flour",
     name: loc("La Pasta Flour & Semolina", "Harinas y sémola La Pasta", "Farine e semola La Pasta"),
     description: loc(
@@ -722,10 +624,112 @@ export const starGroceryFamilyCovers: (CatalogProduct & { href: string })[] = st
 );
 
 /**
- * Temporarily unavailable product families kept in storage.
- * Khutorok canned meats and pâtés are currently not available for export.
+ * Product families kept off the site so they can be put back.
+ * Khutorok canned meats and pâtés are not available for export.
+ * Khutorok pasta, La Pasta durum wheat pasta, and Perfetto were removed in
+ * December 2026: Business Link no longer carries Star Grocery dry pasta.
+ * Photos stay in public/products/star-grocery. To restore a family, move it
+ * back into starGroceryFamilies.
  */
 export const unavailableStarGroceryFamilies: StarGroceryFamily[] = [
+  {
+    slug: "khutorok-pasta",
+    name: loc("Khutorok Pasta", "Pasta Khutorok", "Pasta Khutorok"),
+    description: loc(
+      "Khutorok pasta in 800 g bags, plus 450 g and 700 g spaghetti.",
+      "Pasta Khutorok en bolsas de 800 g, más spaghetti de 450 g y 700 g.",
+      "Pasta Khutorok in buste da 800 g, più spaghetti da 450 g e 700 g.",
+    ),
+    cover: cover("khutorok-pasta"),
+    brand: "Khutorok",
+    groups: [
+      {
+        id: "pasta",
+        label: loc("Pasta", "Pasta", "Pasta"),
+        products: [
+          item("khutorok-pasta", "04_khutorok_pasta", "01", "Khutorok Vermicelli 800 g", "Fideos cabello Khutorok 800 g", "Vermicelli Khutorok 800 g"),
+          item("khutorok-pasta", "04_khutorok_pasta", "02", "Khutorok Penne “Feathers” 800 g", "Penne «Plumas» Khutorok 800 g", "Penne «Piume» Khutorok 800 g"),
+          item("khutorok-pasta", "04_khutorok_pasta", "03", "Khutorok Short Noodles 800 g", "Fideos cortos Khutorok 800 g", "Tagliolini corti Khutorok 800 g"),
+          item("khutorok-pasta", "04_khutorok_pasta", "04", "Khutorok Small Shells 800 g", "Conchitas Khutorok 800 g", "Conchigliette Khutorok 800 g"),
+          item("khutorok-pasta", "04_khutorok_pasta", "05", "Khutorok Shells 800 g", "Conchas Khutorok 800 g", "Conchiglie Khutorok 800 g"),
+          item("khutorok-pasta", "04_khutorok_pasta", "06", "Khutorok Horns 800 g", "Coditos Khutorok 800 g", "Chifferi Khutorok 800 g"),
+          item("khutorok-pasta", "04_khutorok_pasta", "07", "Khutorok Twisted Horns 800 g", "Coditos rizados Khutorok 800 g", "Chifferi rigati Khutorok 800 g"),
+          item("khutorok-pasta", "04_khutorok_pasta", "08", "Khutorok Spirals 800 g", "Espirales Khutorok 800 g", "Fusilli Khutorok 800 g"),
+          item("khutorok-pasta", "04_khutorok_pasta", "09", "Khutorok Tubes 800 g", "Tubitos Khutorok 800 g", "Tubetti Khutorok 800 g"),
+          item("khutorok-pasta", "04_khutorok_pasta", "10", "Khutorok Spaghetti 450 g", "Spaghetti Khutorok 450 g", "Spaghetti Khutorok 450 g"),
+          item("khutorok-pasta", "04_khutorok_pasta", "11", "Khutorok Spaghetti 700 g", "Spaghetti Khutorok 700 g", "Spaghetti Khutorok 700 g"),
+        ],
+      },
+    ],
+  },
+  {
+    slug: "la-pasta-pasta",
+    name: loc("La Pasta Durum Wheat Pasta", "Pasta de trigo duro La Pasta", "Pasta di grano duro La Pasta"),
+    description: loc(
+      "La Pasta 100% durum wheat pasta in 400 g and 700–750 g packs, plus the Protein+ bronze-cut line.",
+      "Pasta La Pasta 100% trigo duro en empaques de 400 g y 700–750 g, más la línea Protein+ trefilada al bronce.",
+      "Pasta La Pasta 100% grano duro in confezioni da 400 g e 700–750 g, più la linea Protein+ trafilata al bronzo.",
+    ),
+    cover: cover("la-pasta-pasta"),
+    brand: "La Pasta",
+    groups: [
+      {
+        id: "protein",
+        label: loc("Protein+, 300 g", "Protein+, 300 g", "Protein+, 300 g"),
+        products: [
+          item("la-pasta-pasta", "10_la_pasta_pasta", "01", "La Pasta Protein+ Fusillini 300 g", "La Pasta Protein+ Fusillini 300 g", "La Pasta Protein+ Fusillini 300 g"),
+          item("la-pasta-pasta", "10_la_pasta_pasta", "02", "La Pasta Protein+ Rigatoni 300 g", "La Pasta Protein+ Rigatoni 300 g", "La Pasta Protein+ Rigatoni 300 g"),
+        ],
+      },
+      {
+        id: "400g",
+        label: loc("400 g packs", "Empaques de 400 g", "Confezioni da 400 g"),
+        products: [
+          item("la-pasta-pasta", "10_la_pasta_pasta", "03", "La Pasta Love Pasta (Hearts) 400 g", "La Pasta Love Pasta (corazones) 400 g", "La Pasta Love Pasta (cuori) 400 g"),
+          item("la-pasta-pasta", "10_la_pasta_pasta", "04", "La Pasta Conchiglie 400 g", "La Pasta Conchiglie 400 g", "La Pasta Conchiglie 400 g"),
+          item("la-pasta-pasta", "10_la_pasta_pasta", "05", "La Pasta Fusilli 400 g", "La Pasta Fusilli 400 g", "La Pasta Fusilli 400 g"),
+          item("la-pasta-pasta", "10_la_pasta_pasta", "06", "La Pasta Stortelli 400 g", "La Pasta Stortelli 400 g", "La Pasta Stortelli 400 g"),
+          item("la-pasta-pasta", "10_la_pasta_pasta", "07", "La Pasta Penne Rigate 400 g", "La Pasta Penne Rigate 400 g", "La Pasta Penne Rigate 400 g"),
+          item("la-pasta-pasta", "10_la_pasta_pasta", "08", "La Pasta Vermicelli 400 g", "La Pasta Vermicelli 400 g", "La Pasta Vermicelli 400 g"),
+        ],
+      },
+      {
+        id: "large",
+        label: loc("700–750 g packs", "Empaques de 700–750 g", "Confezioni da 700–750 g"),
+        products: [
+          item("la-pasta-pasta", "10_la_pasta_pasta", "09", "La Pasta Spaghetti 700 g", "La Pasta Spaghetti 700 g", "La Pasta Spaghetti 700 g"),
+          item("la-pasta-pasta", "10_la_pasta_pasta", "10", "La Pasta Fusilli 750 g", "La Pasta Fusilli 750 g", "La Pasta Fusilli 750 g"),
+          item("la-pasta-pasta", "10_la_pasta_pasta", "11", "La Pasta Penne Rigate 750 g", "La Pasta Penne Rigate 750 g", "La Pasta Penne Rigate 750 g"),
+          item("la-pasta-pasta", "10_la_pasta_pasta", "12", "La Pasta Stortelli 750 g", "La Pasta Stortelli 750 g", "La Pasta Stortelli 750 g"),
+          item("la-pasta-pasta", "10_la_pasta_pasta", "13", "La Pasta Vermicelli 750 g", "La Pasta Vermicelli 750 g", "La Pasta Vermicelli 750 g"),
+          item("la-pasta-pasta", "10_la_pasta_pasta", "14", "La Pasta Conchiglie 750 g", "La Pasta Conchiglie 750 g", "La Pasta Conchiglie 750 g"),
+        ],
+      },
+    ],
+  },
+  {
+    slug: "la-pasta-perfetto",
+    name: loc("La Pasta Perfetto", "La Pasta Perfetto", "La Pasta Perfetto"),
+    description: loc(
+      "Perfetto by La Pasta: semola di grano duro specialty shapes in 400 g packs.",
+      "Perfetto de La Pasta: formatos especiales de sémola de trigo duro en empaques de 400 g.",
+      "Perfetto di La Pasta: formati speciali di semola di grano duro in confezioni da 400 g.",
+    ),
+    cover: cover("la-pasta-perfetto"),
+    brand: "La Pasta",
+    groups: [
+      {
+        id: "perfetto",
+        label: loc("Perfetto, 400 g", "Perfetto, 400 g", "Perfetto, 400 g"),
+        products: [
+          item("la-pasta-perfetto", "11_la_pasta_perfetto", "01", "La Pasta Perfetto Lumache Rigate No. 728 400 g", "La Pasta Perfetto Lumache Rigate n.º 728 400 g", "La Pasta Perfetto Lumache Rigate n. 728 400 g"),
+          item("la-pasta-perfetto", "11_la_pasta_perfetto", "02", "La Pasta Perfetto Stortelli No. 929/35 400 g", "La Pasta Perfetto Stortelli n.º 929/35 400 g", "La Pasta Perfetto Stortelli n. 929/35 400 g"),
+          item("la-pasta-perfetto", "11_la_pasta_perfetto", "03", "La Pasta Perfetto Rigatoni No. 626 400 g", "La Pasta Perfetto Rigatoni n.º 626 400 g", "La Pasta Perfetto Rigatoni n. 626 400 g"),
+          item("la-pasta-perfetto", "11_la_pasta_perfetto", "04", "La Pasta Perfetto Fusillini No. 766 400 g", "La Pasta Perfetto Fusillini n.º 766 400 g", "La Pasta Perfetto Fusillini n. 766 400 g"),
+        ],
+      },
+    ],
+  },
   {
     slug: "hutorok-canned-meat-family-collection",
     name: loc("Khutorok Canned Meat & Pâtés", "Carnes enlatadas y patés Khutorok", "Carni in scatola e paté Khutorok"),

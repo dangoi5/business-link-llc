@@ -56,7 +56,6 @@ const TEXT_BRANDS = new Set([
   "Kitto",
   "La Pasta",
   "Pansky",
-  "Perfetto",
   "The Banka",
 ]);
 

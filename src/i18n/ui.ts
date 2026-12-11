@@ -575,9 +575,9 @@ export const ui = {
   starGrocery: {
     metaTitle: loc("Star Grocery", "Star Grocery", "Star Grocery"),
     metaDescription: loc(
-      "Star Grocery product families from Business Link LLC: Khutorok, Pansky, The Banka, La Pasta, Perfetto and Kitto. Click a family to see individual flavors.",
-      "Familias de producto Star Grocery de Business Link LLC: Khutorok, Pansky, The Banka, La Pasta, Perfetto y Kitto. Abra una familia para ver sabores individuales.",
-      "Famiglie di prodotto Star Grocery di Business Link LLC: Khutorok, Pansky, The Banka, La Pasta, Perfetto e Kitto. Apra una famiglia per vedere i gusti individuali.",
+      "Star Grocery product families from Business Link LLC: Khutorok, Pansky, The Banka, La Pasta and Kitto. Click a family to see individual flavors.",
+      "Familias de producto Star Grocery de Business Link LLC: Khutorok, Pansky, The Banka, La Pasta y Kitto. Abra una familia para ver sabores individuales.",
+      "Famiglie di prodotto Star Grocery di Business Link LLC: Khutorok, Pansky, The Banka, La Pasta e Kitto. Apra una famiglia per vedere i gusti individuali.",
     ),
     heroLabel: loc("Manufacturer", "Fabricante", "Produttore"),
     heroTitle: loc("Star Grocery product families.", "Familias de producto Star Grocery.", "Famiglie di prodotto Star Grocery."),

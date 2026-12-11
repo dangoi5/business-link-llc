@@ -24,6 +24,13 @@ const nextConfig: NextConfig = {
         destination: "/:locale/portfolio/commercial-institutional-supply",
         permanent: true,
       },
+      // Star Grocery dry pasta (Khutorok, La Pasta, Perfetto) is archived.
+      // Temporary so the family pages can come back if the line returns.
+      {
+        source: "/:locale(en|es|it)/portfolio/star-grocery/:family(khutorok-pasta|la-pasta-pasta|la-pasta-perfetto)",
+        destination: "/:locale/portfolio/star-grocery",
+        permanent: false,
+      },
     ];
   },
   async headers() {

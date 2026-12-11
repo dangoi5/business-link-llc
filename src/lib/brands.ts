@@ -399,18 +399,18 @@ export const representedBrands: Brand[] = [
     logo: "/brands/star-grocery-logo.png",
     logoWidth: 54,
     note: loc(
-      "Ukrainian grocery and snack manufacturer. Khutorok, Pansky, The Banka, La Pasta, Perfetto, Kitto, Flint and Hroom.",
-      "Fabricante de abarrotes y snacks de Ucrania. Khutorok, Pansky, The Banka, La Pasta, Perfetto, Kitto, Flint y Hroom.",
-      "Produttore grocery e snack ucraino. Khutorok, Pansky, The Banka, La Pasta, Perfetto, Kitto, Flint e Hroom.",
+      "Ukrainian grocery and snack manufacturer. Khutorok, Pansky, The Banka, La Pasta, Kitto, Flint and Hroom.",
+      "Fabricante de abarrotes y snacks de Ucrania. Khutorok, Pansky, The Banka, La Pasta, Kitto, Flint y Hroom.",
+      "Produttore grocery e snack ucraino. Khutorok, Pansky, The Banka, La Pasta, Kitto, Flint e Hroom.",
     ),
-    subBrands: ["Khutorok", "Pansky", "The Banka", "La Pasta", "Perfetto", "Kitto", "Flint", "Hroom"],
+    subBrands: ["Khutorok", "Pansky", "The Banka", "La Pasta", "Kitto", "Flint", "Hroom"],
     productLines: [
       {
-        label: loc("Pasta & flour", "Pasta y harina", "Pasta e farina"),
+        label: loc("Flour", "Harina", "Farina"),
         detail: loc(
-          "Khutorok, Pansky, La Pasta and Perfetto — dry pasta, wheat, corn, rye, semola, rice and chickpea flours",
-          "Khutorok, Pansky, La Pasta y Perfetto — pasta seca, harinas de trigo, maíz, centeno, sémola, arroz y garbanzo",
-          "Khutorok, Pansky, La Pasta e Perfetto — pasta secca, farine di grano, mais, segale, semola, riso e ceci",
+          "Khutorok, Pansky and La Pasta — wheat, corn, rye, semola, rice and chickpea flours",
+          "Khutorok, Pansky y La Pasta — harinas de trigo, maíz, centeno, sémola, arroz y garbanzo",
+          "Khutorok, Pansky e La Pasta — farine di grano, mais, segale, semola, riso e ceci",
         ),
       },
       {

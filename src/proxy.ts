@@ -39,5 +39,7 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/((?!_next/static|_next/image|.*\\..*).*)"],
+  // Only addresses without a language prefix need the redirect, so skip the
+  // rest to avoid running this on every page view.
+  matcher: ["/((?!_next|api/|(?:en|es|it)(?:/|$)|.*\\..*).*)"],
 };
