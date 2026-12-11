@@ -15,6 +15,8 @@ type RegionTile = {
   columns?: boolean;
   /** Narrower art for tiles whose names would otherwise run into it. */
   artWidth?: string;
+  /** Overrides the default tile height when the market list needs more room. */
+  minHeight?: string;
 };
 
 const tiles: RegionTile[] = [
@@ -54,6 +56,7 @@ const tiles: RegionTile[] = [
     surface: "bg-brand text-white",
     colors: { background: "#1a4590", land: "#3a62ab", market: "#e5a82b" },
     artWidth: "w-[44%]",
+    minHeight: "min-h-80",
   },
   {
     region: "Middle East",
@@ -137,14 +140,14 @@ function RegionMap({ tile, regionMarkets }: { tile: RegionTile; regionMarkets: M
 
 export function MarketRegions({ locale }: { locale: Locale }) {
   return (
-    <ul className="grid gap-3 md:grid-cols-2 lg:grid-cols-12 lg:grid-rows-[auto_12rem_12rem]">
+    <ul className="grid gap-3 md:grid-cols-2 lg:grid-cols-12 lg:grid-rows-[auto_minmax(12rem,auto)_minmax(12rem,auto)]">
       {tiles.map((tile) => {
         const regionMarkets = markets.filter((market) => market.region === tile.region);
         if (!regionMarkets.length) return null;
         return (
           <li
             key={tile.region}
-            className={`relative min-h-44 overflow-hidden rounded-2xl ${tile.surface} ${tile.span}`}
+            className={`relative overflow-hidden rounded-2xl ${tile.minHeight ?? "min-h-44"} ${tile.surface} ${tile.span}`}
           >
             <RegionMap tile={tile} regionMarkets={regionMarkets} />
             <div className="relative p-6 lg:p-8">

@@ -192,7 +192,7 @@ export function Header({ locale }: { locale: Locale }) {
             })}
         </nav>
 
-        <div className="hidden shrink-0 items-center gap-4 md:flex">
+        <div className="hidden shrink-0 items-center gap-4 lg:flex">
           <LanguageSwitcher locale={locale} solid={solid} />
           <Link
             href={localizedHref(locale, "/contact")}
@@ -202,10 +202,12 @@ export function Header({ locale }: { locale: Locale }) {
           </Link>
         </div>
 
-        <div className="flex shrink-0 items-center gap-1 sm:gap-2 md:hidden">
+        <div className="flex shrink-0 items-center gap-1 sm:gap-2 lg:hidden">
           <LanguageSwitcher locale={locale} solid={solid} />
           <button
             type="button"
+            aria-expanded={open}
+            aria-controls="site-menu"
             aria-label={open ? t(locale, ui.common.closeMenu) : t(locale, ui.common.openMenu)}
             className={`flex h-11 w-11 items-center justify-center ${solid ? "text-ink" : "text-white"}`}
             onClick={() => setOpen((v) => !v)}
@@ -220,7 +222,7 @@ export function Header({ locale }: { locale: Locale }) {
       </div>
 
       {open && (
-        <div className="border-t border-line bg-white px-5 py-5 md:hidden">
+        <div id="site-menu" className="border-t border-line bg-white px-5 py-5 lg:hidden">
           <div className="flex flex-col gap-1">
             {navLinks.map((link) => (
               <Link
