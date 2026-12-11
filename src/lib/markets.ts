@@ -66,6 +66,13 @@ export const markets: Market[] = [
     mapIds: ["pe"],
   },
   {
+    id: "ecuador",
+    name: loc("Ecuador", "Ecuador", "Ecuador"),
+    region: "Americas",
+    status: "active",
+    mapIds: ["ec"],
+  },
+  {
     id: "panama",
     name: loc("Panama", "Panamá", "Panama"),
     region: "Americas",
@@ -78,6 +85,13 @@ export const markets: Market[] = [
     region: "Americas",
     status: "active",
     mapIds: ["sv"],
+  },
+  {
+    id: "nicaragua",
+    name: loc("Nicaragua", "Nicaragua", "Nicaragua"),
+    region: "Americas",
+    status: "active",
+    mapIds: ["ni"],
   },
   {
     id: "guatemala",
