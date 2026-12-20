@@ -310,9 +310,11 @@ export type PortfolioProduct = {
   name: Loc;
   description: Loc;
   image: string;
+  coverImage?: string;
   details?: Loc[];
   imageFit?: "cover" | "contain";
   nutrition?: NutritionFacts;
+  nutritionLabel?: { src: string; alt: string };
   unavailableForExport?: boolean;
   href?: string;
 };

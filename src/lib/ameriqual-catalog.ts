@@ -43,6 +43,18 @@ const trays24 = loc("24 trays / case", "24 bandejas / caja", "24 vassoi / carton
 const microwaveTray = loc("Microwaveable tray", "Bandeja apta para microondas", "Vassoio per microonde");
 const noAddedSugars = loc("No added sugars", "Sin azúcares añadidos", "Senza zuccheri aggiunti");
 
+function trayArtwork(name: string, nutrition: string) {
+  const base = `/products/ameriqual/flb-tray-${name}`;
+  return {
+    image: `${base}.jpg`,
+    coverImage: `${base}-pack.webp`,
+    nutritionLabel: {
+      src: `${base}-nutrition.webp`,
+      alt: `Nutrition Facts. Serving size: 1 tray (198 g). ${nutrition} Percentages are Daily Values based on a 2,000 calorie diet.`,
+    },
+  };
+}
+
 export const ameriqualShelfStableProducts: PortfolioProduct[] = [
   {
     slug: "premium-white-chicken",
@@ -559,17 +571,10 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
       "Res y fideos cocidos de Food Life Balanced, en bandeja de 7 oz apta para microondas. Lista para calentar, con 2 años de vida útil desde la producción. 24 bandejas por caja.",
       "Manzo e noodles cotti di Food Life Balanced, in vassoio da 7 oz per microonde. Pronto da riscaldare, con 2 anni di durata di conservazione dalla produzione. 24 vassoi per cartone.",
     ),
-    image: "/products/ameriqual/flb-tray-beef-noodles.jpg",
+    ...trayArtwork("beef-noodles",
+      "260 calories. Total fat 8 g (10%), saturated fat 3.5 g (18%), trans fat 0 g, cholesterol 20 mg (7%), sodium 460 mg (20%), total carbohydrate 30 g (11%), dietary fiber 2 g (7%), total sugars 2 g including 0 g added sugars (0%), protein 15 g, vitamin D 0.2 mcg (2%), calcium 50 mg (4%), iron 1.9 mg (10%), potassium 520 mg (10%).",
+    ),
     details: [flb, tray7, trays24, shelf2, microwaveTray],
-    nutrition: nf("1 Tray (198g)", "1 bandeja (198 g)", "1 vassoio (198 g)", "260", {
-      servingsEn: "1 serving",
-      servingsEs: "1 porción",
-      servingsIt: "1 porzione",
-      protein: "15g",
-      fat: "8g",
-      carbs: "30g",
-      sodium: "460mg",
-    }),
   },
   {
     slug: "jambalaya-tray",
@@ -579,17 +584,10 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
       "Pollo estilo criollo y arroz integral con tomates y pimientos asados. Sin gluten y sin lácteos, en bandeja de 7 oz apta para microondas, con 2 años de vida útil. 24 bandejas por caja.",
       "Pollo in stile creolo e riso integrale con pomodori e peperoni arrostiti. Senza glutine e senza latticini, in vassoio da 7 oz per microonde, con 2 anni di durata di conservazione. 24 vassoi per cartone.",
     ),
-    image: "/products/ameriqual/flb-tray-jambalaya.jpg",
+    ...trayArtwork("jambalaya",
+      "250 calories. Total fat 10 g (13%), saturated fat 2 g (10%), trans fat 0 g, cholesterol 45 mg (15%), sodium 480 mg (21%), total carbohydrate 23 g (8%), dietary fiber 2 g (7%), total sugars 1 g including 0 g added sugars (0%), protein 14 g, vitamin D 0.1 mcg (0%), calcium 30 mg (2%), iron 1.2 mg (6%), potassium 400 mg (8%).",
+    ),
     details: [flb, tray7, trays24, shelf2, microwaveTray, glutenFree, dairyFree],
-    nutrition: nf("1 Tray (198g)", "1 bandeja (198 g)", "1 vassoio (198 g)", "250", {
-      servingsEn: "1 serving",
-      servingsEs: "1 porción",
-      servingsIt: "1 porzione",
-      protein: "14g",
-      fat: "10g",
-      carbs: "23g",
-      sodium: "480mg",
-    }),
   },
   {
     slug: "chana-masala-tray",
@@ -599,17 +597,10 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
       "Garbanzos en un curry de tomate sabroso. Sin gluten, sin lácteos y vegano, en bandeja de 7 oz apta para microondas, con 2 años de vida útil. 24 bandejas por caja.",
       "Ceci in un curry di pomodoro saporito. Senza glutine, senza latticini e vegano, in vassoio da 7 oz per microonde, con 2 anni di durata di conservazione. 24 vassoi per cartone.",
     ),
-    image: "/products/ameriqual/flb-tray-chana-masala.jpg",
+    ...trayArtwork("chana-masala",
+      "270 calories. Total fat 8 g (10%), saturated fat 1.5 g (8%), trans fat 0 g, cholesterol 0 mg (0%), sodium 450 mg (20%), total carbohydrate 35 g (13%), dietary fiber 9 g (32%), total sugars 4 g including 1 g added sugars (2%), protein 15 g, vitamin D 0 mcg (0%), calcium 105 mg (8%), iron 6 mg (35%), potassium 862 mg (20%).",
+    ),
     details: [flb, tray7, trays24, shelf2, microwaveTray, glutenFree, dairyFree, vegan],
-    nutrition: nf("1 Tray (198g)", "1 bandeja (198 g)", "1 vassoio (198 g)", "270", {
-      servingsEn: "1 serving",
-      servingsEs: "1 porción",
-      servingsIt: "1 porzione",
-      protein: "15g",
-      fat: "8g",
-      carbs: "35g",
-      sodium: "450mg",
-    }),
   },
   {
     slug: "chicken-wild-rice-tray",
@@ -619,17 +610,10 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
       "Pollo y arroz salvaje cocidos de Food Life Balanced. Sin gluten y sin lácteos, en bandeja de 7 oz apta para microondas, con 2 años de vida útil. 24 bandejas por caja.",
       "Pollo e riso selvatico cotti di Food Life Balanced. Senza glutine e senza latticini, in vassoio da 7 oz per microonde, con 2 anni di durata di conservazione. 24 vassoi per cartone.",
     ),
-    image: "/products/ameriqual/flb-tray-chicken-wild-rice.jpg",
+    ...trayArtwork("chicken-wild-rice",
+      "250 calories. Total fat 5 g (6%), saturated fat 1 g (5%), trans fat 0 g, cholesterol 30 mg (10%), sodium 410 mg (18%), total carbohydrate 34 g (12%), dietary fiber 3 g (11%), total sugars 1 g including 0 g added sugars (0%), protein 15 g, vitamin D 0.1 mcg (0%), calcium 10 mg (0%), iron 0.9 mg (6%), potassium 260 mg (6%).",
+    ),
     details: [flb, tray7, trays24, shelf2, microwaveTray, glutenFree, dairyFree],
-    nutrition: nf("1 Tray (198g)", "1 bandeja (198 g)", "1 vassoio (198 g)", "250", {
-      servingsEn: "1 serving",
-      servingsEs: "1 porción",
-      servingsIt: "1 porzione",
-      protein: "15g",
-      fat: "5g",
-      carbs: "34g",
-      sodium: "410mg",
-    }),
   },
   {
     slug: "homestyle-chicken-vegetables-tray",
@@ -639,17 +623,10 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
       "Pollo casero con verduras, totalmente cocido. Sin lácteos, en bandeja de 7 oz apta para microondas, con 2 años de vida útil. 24 bandejas por caja.",
       "Pollo casalingo con verdure, completamente cotto. Senza latticini, in vassoio da 7 oz per microonde, con 2 anni di durata di conservazione. 24 vassoi per cartone.",
     ),
-    image: "/products/ameriqual/flb-tray-homestyle-chicken-vegetables.jpg",
+    ...trayArtwork("homestyle-chicken-vegetables",
+      "260 calories. Total fat 10 g (13%), saturated fat 2 g (10%), trans fat 0 g, cholesterol 25 mg (8%), sodium 450 mg (20%), total carbohydrate 23 g (8%), dietary fiber 3 g (11%), total sugars 2 g including 0 g added sugars (0%), protein 15 g, vitamin D 0.1 mcg (0%), calcium 20 mg (2%), iron 0.8 mg (4%), potassium 310 mg (6%).",
+    ),
     details: [flb, tray7, trays24, shelf2, microwaveTray, dairyFree],
-    nutrition: nf("1 Tray (198g)", "1 bandeja (198 g)", "1 vassoio (198 g)", "260", {
-      servingsEn: "1 serving",
-      servingsEs: "1 porción",
-      servingsIt: "1 porzione",
-      protein: "15g",
-      fat: "10g",
-      carbs: "23g",
-      sodium: "450mg",
-    }),
   },
   {
     slug: "chicken-pesto-pasta-tray",
@@ -659,17 +636,10 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
       "Pasta pesto con pollo, totalmente cocida y sin azúcares añadidos. Lista para calentar en bandeja de 7 oz apta para microondas, con 2 años de vida útil desde la producción. 24 bandejas por caja.",
       "Pasta al pesto con pollo, completamente cotta e senza zuccheri aggiunti. Pronta da riscaldare in vassoio da 7 oz per microonde, con 2 anni di durata di conservazione dalla produzione. 24 vassoi per cartone.",
     ),
-    image: "/products/ameriqual/flb-tray-chicken-pesto-pasta.jpg",
+    ...trayArtwork("chicken-pesto-pasta",
+      "260 calories. Total fat 10 g (13%), saturated fat 3 g (15%), trans fat 0 g, cholesterol 35 mg (12%), sodium 460 mg (20%), total carbohydrate 25 g (9%), dietary fiber 1 g (4%), total sugars 2 g including 0 g added sugars (0%), protein 15 g, vitamin D 0.1 mcg (0%), calcium 100 mg (8%), iron 3 mg (15%), potassium 380 mg (8%).",
+    ),
     details: [flb, tray7, trays24, shelf2, microwaveTray, noAddedSugars],
-    nutrition: nf("1 Tray (198g)", "1 bandeja (198 g)", "1 vassoio (198 g)", "260", {
-      servingsEn: "1 serving",
-      servingsEs: "1 porción",
-      servingsIt: "1 porzione",
-      protein: "15g",
-      fat: "10g",
-      carbs: "25g",
-      sodium: "460mg",
-    }),
   },
   {
     slug: "joy2-peanut-butter",

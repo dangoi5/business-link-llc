@@ -28,12 +28,14 @@ export type LocalizedNutrition = {
  */
 export type Placement =
   | { kind: "cover" }
+  | { kind: "contain" }
   | { kind: "pack"; bg: string; blend: boolean; left: number; top: number; width: number; height: number };
 
 export type ProductCardView = {
   slug: string;
   name: string;
   image: string;
+  coverImage?: string;
   logo?: { src: string; alt: string };
   textBrand?: string;
   brand?: string;
@@ -43,6 +45,7 @@ export type ProductCardView = {
   unavailableForExport?: boolean;
   description: string;
   nutrition?: LocalizedNutrition;
+  nutritionLabel?: { src: string; alt: string };
   cardPlace: Placement;
   detailPlace: Placement;
 };
@@ -68,6 +71,9 @@ function SquarePhoto({
 
   if (place.kind === "cover") {
     return <Image src={src} alt={alt} fill className={`object-cover ${className}`} sizes={sizes} />;
+  }
+  if (place.kind === "contain") {
+    return <Image src={src} alt={alt} fill className={`object-contain p-[7%] ${className}`} sizes={sizes} />;
   }
   const pct = (value: number) => `${(value * 100).toFixed(2)}%`;
   return (
@@ -177,7 +183,7 @@ function ProductCard({ view, locale }: { view: ProductCardView; locale: Locale }
         style={{ background: view.cardPlace.kind === "pack" ? view.cardPlace.bg : PHOTO_BG_HEX }}
       >
         <SquarePhoto
-          src={view.image}
+          src={view.coverImage ?? view.image}
           alt={view.name}
           place={view.cardPlace}
           sizesVw={[50, 33, 25]}
@@ -233,14 +239,14 @@ function ProductCard({ view, locale }: { view: ProductCardView; locale: Locale }
 
 /** The contents of the details window: photo, product information and nutrition facts. */
 function ProductDetail({ view, locale }: { view: ProductCardView; locale: Locale }) {
-  const nutrition = view.nutrition;
+  const { nutrition, nutritionLabel } = view;
   const inquireHref = `${localizedHref(locale, "/contact")}?product=${encodeURIComponent(view.name)}`;
   const greyChips = [view.logo ? view.textBrand : undefined, view.size].filter(Boolean) as string[];
 
   return (
     <div
       className={`grid lg:h-[min(88dvh,760px)] ${
-        nutrition
+        nutritionLabel || nutrition
           ? "lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)_19rem]"
           : "lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]"
       }`}
@@ -324,9 +330,19 @@ function ProductDetail({ view, locale }: { view: ProductCardView; locale: Locale
         </div>
       </div>
 
-      {nutrition ? (
+      {nutritionLabel || nutrition ? (
         <div className="border-t border-line bg-white p-5 pb-8 sm:p-8 lg:overflow-y-auto lg:border-t-0 lg:border-l lg:px-6 lg:pt-20">
-          <NutritionLabel nutrition={nutrition} locale={locale} />
+          {nutritionLabel ? (
+            <Image
+              src={nutritionLabel.src}
+              alt={nutritionLabel.alt}
+              lang="en"
+              width={334}
+              height={677}
+              className="mx-auto h-auto w-full max-w-[334px]"
+              unoptimized
+            />
+          ) : nutrition ? <NutritionLabel nutrition={nutrition} locale={locale} /> : null}
         </div>
       ) : null}
     </div>
