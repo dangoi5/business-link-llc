@@ -315,6 +315,7 @@ export type PortfolioProduct = {
   imageFit?: "cover" | "contain";
   nutrition?: NutritionFacts;
   nutritionLabel?: { src: string; alt: string };
+  nutritionLabels?: { src: string; alt: string; width: number; height: number; caption: Loc }[];
   unavailableForExport?: boolean;
   href?: string;
 };

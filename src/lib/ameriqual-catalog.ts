@@ -66,6 +66,15 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/white-chicken.jpg",
     details: [flb, loc("2.6 oz pouch", "Sobre de 2.6 oz", "Busta da 2.6 oz"), shelf4, dairyFree, glutenFree],
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-premium-white-chicken-2-6oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Premium White Chicken, 2.6 oz pouch, from the Food Life Balanced catalog, page 5.",
+        width: 277,
+        height: 568,
+        caption: loc("2.6 oz pouch", "Sobre de 2.6 oz", "Busta da 2.6 oz"),
+      },
+    ],
   },
   {
     slug: "premium-chicken-salad",
@@ -77,15 +86,22 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/chicken-salad.jpg",
     details: [flb, loc("2.6 / 4.5 oz", "2.6 / 4.5 oz", "2.6 / 4.5 oz"), shelf4, dairyFree, glutenFree],
-    nutrition: nf("2 oz (56g)", "2 oz (56 g)", "2 oz (56 g)", "80", {
-      servingsEn: "About 2 servings (4.5 oz pouch)",
-      servingsEs: "Aprox. 2 porciones (sobre de 4.5 oz)",
-      servingsIt: "Circa 2 porzioni (busta da 4.5 oz)",
-      protein: "7g",
-      fat: "2.5g",
-      carbs: "2g",
-      sodium: "260mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-premium-chicken-salad-2-6oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Premium Chicken Salad, 2.6 oz pouch, from the Food Life Balanced catalog, page 8.",
+        width: 318,
+        height: 565,
+        caption: loc("2.6 oz pouch", "Sobre de 2.6 oz", "Busta da 2.6 oz"),
+      },
+      {
+        src: "/products/ameriqual/flb-premium-chicken-salad-4-5oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Premium Chicken Salad, 4.5 oz pouch, from the Food Life Balanced catalog, page 9.",
+        width: 306,
+        height: 568,
+        caption: loc("4.5 oz pouch", "Sobre de 4.5 oz", "Busta da 4.5 oz"),
+      },
+    ],
   },
   {
     slug: "buffalo-style-chicken",
@@ -97,15 +113,22 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/buffalo-chicken.jpg",
     details: [flb, loc("2.6 / 4.5 oz", "2.6 / 4.5 oz", "2.6 / 4.5 oz"), shelf4, noMsg, dairyFree, glutenFree],
-    nutrition: nf("2 oz (56g)", "2 oz (56 g)", "2 oz (56 g)", "90", {
-      servingsEn: "About 2 servings (4.5 oz pouch)",
-      servingsEs: "Aprox. 2 porciones (sobre de 4.5 oz)",
-      servingsIt: "Circa 2 porzioni (busta da 4.5 oz)",
-      protein: "9g",
-      fat: "3.5g",
-      carbs: "3g",
-      sodium: "210mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-buffalo-style-chicken-2-6oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Buffalo Style Chicken, 2.6 oz pouch, from the Food Life Balanced catalog, page 10.",
+        width: 318,
+        height: 565,
+        caption: loc("2.6 oz pouch", "Sobre de 2.6 oz", "Busta da 2.6 oz"),
+      },
+      {
+        src: "/products/ameriqual/flb-buffalo-style-chicken-4-5oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Buffalo Style Chicken, 4.5 oz pouch, from the Food Life Balanced catalog, page 11.",
+        width: 288,
+        height: 570,
+        caption: loc("4.5 oz pouch", "Sobre de 4.5 oz", "Busta da 4.5 oz"),
+      },
+    ],
   },
   {
     slug: "bbq-style-white-chicken",
@@ -117,15 +140,22 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/bbq-white-chicken.jpg",
     details: [flb, loc("2.6 / 4.5 oz", "2.6 / 4.5 oz", "2.6 / 4.5 oz"), shelf4, dairyFree, glutenFree],
-    nutrition: nf("2 oz (56g)", "2 oz (56 g)", "2 oz (56 g)", "90", {
-      servingsEn: "About 2 servings (4.5 oz pouch)",
-      servingsEs: "Aprox. 2 porciones (sobre de 4.5 oz)",
-      servingsIt: "Circa 2 porzioni (busta da 4.5 oz)",
-      protein: "11g",
-      fat: "3.5g",
-      carbs: "3g",
-      sodium: "410mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-bbq-style-white-chicken-2-6oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for BBQ Style White Chicken, 2.6 oz pouch, from the Food Life Balanced catalog, page 12.",
+        width: 319,
+        height: 566,
+        caption: loc("2.6 oz pouch", "Sobre de 2.6 oz", "Busta da 2.6 oz"),
+      },
+      {
+        src: "/products/ameriqual/flb-bbq-style-white-chicken-4-5oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for BBQ Style White Chicken, 4.5 oz pouch, from the Food Life Balanced catalog, page 13.",
+        width: 306,
+        height: 570,
+        caption: loc("4.5 oz pouch", "Sobre de 4.5 oz", "Busta da 4.5 oz"),
+      },
+    ],
   },
   {
     slug: "pollo-asado",
@@ -137,15 +167,15 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/pollo-asado.jpg",
     details: [flb, loc("4.5 oz pouch", "Sobre de 4.5 oz", "Busta da 4.5 oz"), shelf4, dairyFree, glutenFree],
-    nutrition: nf("2 oz (56g)", "2 oz (56 g)", "2 oz (56 g)", "90", {
-      servingsEn: "About 2 servings",
-      servingsEs: "Aprox. 2 porciones",
-      servingsIt: "Circa 2 porzioni",
-      protein: "11g",
-      fat: "3.5g",
-      carbs: "3g",
-      sodium: "310mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-pollo-asado-4-5oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Pollo Asado, 4.5 oz pouch, from the Food Life Balanced catalog, page 14.",
+        width: 288,
+        height: 569,
+        caption: loc("4.5 oz pouch", "Sobre de 4.5 oz", "Busta da 4.5 oz"),
+      },
+    ],
   },
   {
     slug: "bbq-style-sauce-with-beef",
@@ -157,15 +187,15 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/bbq-sauce-with-beef.jpg",
     details: [flb, loc("4.5 oz pouch", "Sobre de 4.5 oz", "Busta da 4.5 oz"), shelf4, dairyFree, glutenFree],
-    nutrition: nf("2 oz (56g)", "2 oz (56 g)", "2 oz (56 g)", "70", {
-      servingsEn: "About 2 servings",
-      servingsEs: "Aprox. 2 porciones",
-      servingsIt: "Circa 2 porzioni",
-      protein: "8g",
-      fat: "1.5g",
-      carbs: "7g",
-      sodium: "180mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-bbq-style-sauce-with-beef-4-5oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for BBQ Style Sauce with Beef, 4.5 oz pouch, from the Food Life Balanced catalog, page 15.",
+        width: 306,
+        height: 569,
+        caption: loc("4.5 oz pouch", "Sobre de 4.5 oz", "Busta da 4.5 oz"),
+      },
+    ],
   },
   {
     slug: "hearty-beef-stew",
@@ -177,15 +207,22 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/hearty-beef-stew.jpg",
     details: [flb, loc("7 / 15 oz", "7 / 15 oz", "7 / 15 oz"), shelf4, dairyFree],
-    nutrition: nf("1 cup (270g)", "1 taza (270 g)", "1 tazza (270 g)", "170", {
-      servingsEn: "About 2 servings (15 oz pouch)",
-      servingsEs: "Aprox. 2 porciones (sobre de 15 oz)",
-      servingsIt: "Circa 2 porzioni (busta da 15 oz)",
-      protein: "6g",
-      fat: "3.5g",
-      carbs: "27g",
-      sodium: "590mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-hearty-beef-stew-7oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Hearty Beef Stew, 7 oz pouch, from the Food Life Balanced catalog, page 16.",
+        width: 268,
+        height: 578,
+        caption: loc("7 oz pouch", "Sobre de 7 oz", "Busta da 7 oz"),
+      },
+      {
+        src: "/products/ameriqual/flb-hearty-beef-stew-15oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Hearty Beef Stew, 15 oz pouch, from the Food Life Balanced catalog, page 31.",
+        width: 246,
+        height: 576,
+        caption: loc("15 oz pouch", "Sobre de 15 oz", "Busta da 15 oz"),
+      },
+    ],
   },
   {
     slug: "cheesy-mac",
@@ -197,12 +234,15 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/cheesy-mac.jpg",
     details: [flb, loc("7 oz pouch", "Sobre de 7 oz", "Busta da 7 oz"), shelf4, easyTear],
-    nutrition: nf("1 pouch (198g)", "1 sobre (198 g)", "1 busta (198 g)", "160", {
-      protein: "8g",
-      fat: "2.5g",
-      carbs: "24g",
-      sodium: "470mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-cheesy-mac-7oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Cheesy Mac, 7 oz pouch, from the Food Life Balanced catalog, page 17.",
+        width: 305,
+        height: 576,
+        caption: loc("7 oz pouch", "Sobre de 7 oz", "Busta da 7 oz"),
+      },
+    ],
   },
   {
     slug: "spaghetti-tomato-sauce",
@@ -214,12 +254,15 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/spaghetti-tomato-sauce.jpg",
     details: [flb, loc("7 oz pouch", "Sobre de 7 oz", "Busta da 7 oz"), shelf4, dairyFree],
-    nutrition: nf("1 pouch (198g)", "1 sobre (198 g)", "1 busta (198 g)", "150", {
-      protein: "5g",
-      fat: "2.5g",
-      carbs: "28g",
-      sodium: "470mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-spaghetti-tomato-sauce-7oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Spaghetti in Tomato Sauce, 7 oz pouch, from the Food Life Balanced catalog, page 18.",
+        width: 304,
+        height: 576,
+        caption: loc("7 oz pouch", "Sobre de 7 oz", "Busta da 7 oz"),
+      },
+    ],
   },
   {
     slug: "chili-with-bean",
@@ -231,15 +274,22 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/chili-with-bean.jpg",
     details: [flb, loc("7 / 15 oz", "7 / 15 oz", "7 / 15 oz"), shelf4, dairyFree, glutenFree],
-    nutrition: nf("1 cup (230g)", "1 taza (230 g)", "1 tazza (230 g)", "260", {
-      servingsEn: "About 2 servings (15 oz pouch)",
-      servingsEs: "Aprox. 2 porciones (sobre de 15 oz)",
-      servingsIt: "Circa 2 porzioni (busta da 15 oz)",
-      protein: "14g",
-      fat: "5g",
-      carbs: "41g",
-      sodium: "330mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-chili-with-bean-7oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Chili with Bean, 7 oz pouch, from the Food Life Balanced catalog, page 19.",
+        width: 302,
+        height: 571,
+        caption: loc("7 oz pouch", "Sobre de 7 oz", "Busta da 7 oz"),
+      },
+      {
+        src: "/products/ameriqual/flb-chili-with-bean-15oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Chili with Bean, 15 oz pouch, from the Food Life Balanced catalog, page 26.",
+        width: 238,
+        height: 577,
+        caption: loc("15 oz pouch", "Sobre de 15 oz", "Busta da 15 oz"),
+      },
+    ],
   },
   {
     slug: "pasta-garden-vegetables",
@@ -251,12 +301,15 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/pasta-garden-vegetables.jpg",
     details: [flb, loc("8 oz pouch", "Sobre de 8 oz", "Busta da 8 oz"), shelf4, dairyFree],
-    nutrition: nf("1 pouch (227g)", "1 sobre (227 g)", "1 busta (227 g)", "380", {
-      protein: "11g",
-      fat: "15g",
-      carbs: "46g",
-      sodium: "300mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-pasta-garden-vegetables-8oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Pasta with Garden Vegetables, 8 oz pouch, from the Food Life Balanced catalog, page 20.",
+        width: 282,
+        height: 580,
+        caption: loc("8 oz pouch", "Sobre de 8 oz", "Busta da 8 oz"),
+      },
+    ],
   },
   {
     slug: "southwestern-chicken-rice",
@@ -268,15 +321,22 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/southwestern-chicken-rice.jpg",
     details: [flb, loc("8 / 15 oz", "8 / 15 oz", "8 / 15 oz"), shelf4, dairyFree, glutenFree],
-    nutrition: nf("1 cup (275g)", "1 taza (275 g)", "1 tazza (275 g)", "220", {
-      servingsEn: "About 2 servings (15 oz pouch)",
-      servingsEs: "Aprox. 2 porciones (sobre de 15 oz)",
-      servingsIt: "Circa 2 porzioni (busta da 15 oz)",
-      protein: "14g",
-      fat: "3.5g",
-      carbs: "42g",
-      sodium: "480mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-southwestern-chicken-rice-8oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Southwestern Chicken with Beans & Rice, 8 oz pouch, from the Food Life Balanced catalog, page 21.",
+        width: 280,
+        height: 574,
+        caption: loc("8 oz pouch", "Sobre de 8 oz", "Busta da 8 oz"),
+      },
+      {
+        src: "/products/ameriqual/flb-southwestern-chicken-rice-15oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Southwestern Chicken with Beans & Rice, 15 oz pouch, from the Food Life Balanced catalog, page 25.",
+        width: 239,
+        height: 578,
+        caption: loc("15 oz pouch", "Sobre de 15 oz", "Busta da 15 oz"),
+      },
+    ],
   },
   {
     slug: "white-chicken-chili",
@@ -288,15 +348,22 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/white-chicken-chili.jpg",
     details: [flb, loc("8 / 15 oz", "8 / 15 oz", "8 / 15 oz"), shelf4, dairyFree, glutenFree],
-    nutrition: nf("1 cup (275g)", "1 taza (275 g)", "1 tazza (275 g)", "200", {
-      servingsEn: "About 2 servings (15 oz pouch)",
-      servingsEs: "Aprox. 2 porciones (sobre de 15 oz)",
-      servingsIt: "Circa 2 porzioni (busta da 15 oz)",
-      protein: "17g",
-      fat: "5g",
-      carbs: "28g",
-      sodium: "480mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-white-chicken-chili-8oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for White Chicken Chili, 8 oz pouch, from the Food Life Balanced catalog, page 22.",
+        width: 281,
+        height: 576,
+        caption: loc("8 oz pouch", "Sobre de 8 oz", "Busta da 8 oz"),
+      },
+      {
+        src: "/products/ameriqual/flb-white-chicken-chili-15oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for White Chicken Chili, 15 oz pouch, from the Food Life Balanced catalog, page 24.",
+        width: 249,
+        height: 576,
+        caption: loc("15 oz pouch", "Sobre de 15 oz", "Busta da 15 oz"),
+      },
+    ],
   },
   {
     slug: "spaghetti-meat-sauce",
@@ -308,12 +375,15 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/spaghetti-meat-sauce.jpg",
     details: [flb, loc("8 oz pouch", "Sobre de 8 oz", "Busta da 8 oz"), shelf4, dairyFree],
-    nutrition: nf("1 pouch (227g)", "1 sobre (227 g)", "1 busta (227 g)", "210", {
-      protein: "8g",
-      fat: "6g",
-      carbs: "32g",
-      sodium: "480mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-spaghetti-meat-sauce-8oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Spaghetti with Meat Sauce, 8 oz pouch, from the Food Life Balanced catalog, page 23.",
+        width: 281,
+        height: 577,
+        caption: loc("8 oz pouch", "Sobre de 8 oz", "Busta da 8 oz"),
+      },
+    ],
   },
   {
     slug: "pizza-mac",
@@ -325,15 +395,15 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/pizza-mac.jpg",
     details: [flb, loc("15 oz pouch", "Sobre de 15 oz", "Busta da 15 oz"), shelf4, easyTear],
-    nutrition: nf("1 cup (260g)", "1 taza (260 g)", "1 tazza (260 g)", "170", {
-      servingsEn: "About 2 servings",
-      servingsEs: "Aprox. 2 porciones",
-      servingsIt: "Circa 2 porzioni",
-      protein: "5g",
-      fat: "1.5g",
-      carbs: "35g",
-      sodium: "310mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-pizza-mac-15oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Pizza Mac, 15 oz pouch, from the Food Life Balanced catalog, page 27.",
+        width: 241,
+        height: 573,
+        caption: loc("15 oz pouch", "Sobre de 15 oz", "Busta da 15 oz"),
+      },
+    ],
   },
   {
     slug: "pasta-traditional-meat-sauce",
@@ -345,15 +415,15 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/pasta-meat-sauce.jpg",
     details: [flb, loc("15 oz pouch", "Sobre de 15 oz", "Busta da 15 oz"), shelf4, dairyFree],
-    nutrition: nf("1 cup (270g)", "1 taza (270 g)", "1 tazza (270 g)", "210", {
-      servingsEn: "About 2 servings",
-      servingsEs: "Aprox. 2 porciones",
-      servingsIt: "Circa 2 porzioni",
-      protein: "8g",
-      fat: "2.5g",
-      carbs: "38g",
-      sodium: "480mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-pasta-traditional-meat-sauce-15oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Pasta with Traditional Meat Sauce, 15 oz pouch, from the Food Life Balanced catalog, page 28.",
+        width: 245,
+        height: 576,
+        caption: loc("15 oz pouch", "Sobre de 15 oz", "Busta da 15 oz"),
+      },
+    ],
   },
   {
     slug: "marinara-mac",
@@ -365,15 +435,15 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/marinara-mac.jpg",
     details: [flb, loc("15 oz pouch", "Sobre de 15 oz", "Busta da 15 oz"), shelf4, dairyFree, vegan],
-    nutrition: nf("1 cup (260g)", "1 taza (260 g)", "1 tazza (260 g)", "170", {
-      servingsEn: "About 2 servings",
-      servingsEs: "Aprox. 2 porciones",
-      servingsIt: "Circa 2 porzioni",
-      protein: "5g",
-      fat: "0.5g",
-      carbs: "35g",
-      sodium: "310mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-marinara-mac-15oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Marinara Mac, 15 oz pouch, from the Food Life Balanced catalog, page 29.",
+        width: 241,
+        height: 573,
+        caption: loc("15 oz pouch", "Sobre de 15 oz", "Busta da 15 oz"),
+      },
+    ],
   },
   {
     slug: "hot-chili",
@@ -385,15 +455,15 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/hot-chili.jpg",
     details: [flb, loc("15 oz pouch", "Sobre de 15 oz", "Busta da 15 oz"), shelf4, dairyFree, glutenFree],
-    nutrition: nf("1 cup (275g)", "1 taza (275 g)", "1 tazza (275 g)", "210", {
-      servingsEn: "About 2 servings",
-      servingsEs: "Aprox. 2 porciones",
-      servingsIt: "Circa 2 porzioni",
-      protein: "12g",
-      fat: "4.5g",
-      carbs: "38g",
-      sodium: "480mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-hot-chili-15oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Hot Chili, 15 oz pouch, from the Food Life Balanced catalog, page 30.",
+        width: 245,
+        height: 577,
+        caption: loc("15 oz pouch", "Sobre de 15 oz", "Busta da 15 oz"),
+      },
+    ],
   },
   {
     slug: "ring-o-roni",
@@ -405,15 +475,15 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/ring-o-roni.jpg",
     details: [flb, loc("15 oz pouch", "Sobre de 15 oz", "Busta da 15 oz"), shelf4],
-    nutrition: nf("1 cup (260g)", "1 taza (260 g)", "1 tazza (260 g)", "170", {
-      servingsEn: "About 2 servings",
-      servingsEs: "Aprox. 2 porciones",
-      servingsIt: "Circa 2 porzioni",
-      protein: "5g",
-      fat: "1g",
-      carbs: "35g",
-      sodium: "480mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-ring-o-roni-15oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Ring-O-Roni, 15 oz pouch, from the Food Life Balanced catalog, page 32.",
+        width: 241,
+        height: 574,
+        caption: loc("15 oz pouch", "Sobre de 15 oz", "Busta da 15 oz"),
+      },
+    ],
   },
   {
     slug: "condensed-chicken-noodle-soup",
@@ -425,15 +495,15 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/chicken-noodle-soup.jpg",
     details: [flb, loc("10 oz pouch", "Sobre de 10 oz", "Busta da 10 oz"), shelf4, dairyFree],
-    nutrition: nf("1/2 cup condensed (140g)", "1/2 taza condensada (140 g)", "1/2 tazza condensata (140 g)", "70", {
-      servingsEn: "About 2 servings",
-      servingsEs: "Aprox. 2 porciones",
-      servingsIt: "Circa 2 porzioni",
-      protein: "3g",
-      fat: "1g",
-      carbs: "12g",
-      sodium: "340mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-condensed-chicken-noodle-soup-10oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Condensed Chicken Noodle Soup, 10 oz pouch, from the Food Life Balanced catalog, page 33.",
+        width: 270,
+        height: 575,
+        caption: loc("10 oz pouch", "Sobre de 10 oz", "Busta da 10 oz"),
+      },
+    ],
   },
   {
     slug: "condensed-cream-of-mushroom-soup",
@@ -445,15 +515,15 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/cream-of-mushroom.jpg",
     details: [flb, loc("10 oz pouch", "Sobre de 10 oz", "Busta da 10 oz"), shelf4, easyTear],
-    nutrition: nf("1/2 cup condensed (110g)", "1/2 taza condensada (110 g)", "1/2 tazza condensata (110 g)", "90", {
-      servingsEn: "About 2.5 servings",
-      servingsEs: "Aprox. 2.5 porciones",
-      servingsIt: "Circa 2.5 porzioni",
-      protein: "3g",
-      fat: "5g",
-      carbs: "9g",
-      sodium: "340mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-condensed-cream-of-mushroom-soup-10oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Condensed Cream of Mushroom Soup, 10 oz pouch, from the Food Life Balanced catalog, page 34.",
+        width: 336,
+        height: 570,
+        caption: loc("10 oz pouch", "Sobre de 10 oz", "Busta da 10 oz"),
+      },
+    ],
   },
   {
     slug: "condensed-tomato-soup",
@@ -465,15 +535,15 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/tomato-soup.jpg",
     details: [flb, loc("10 oz pouch", "Sobre de 10 oz", "Busta da 10 oz"), shelf4, dairyFree, vegan],
-    nutrition: nf("1/2 cup condensed (110g)", "1/2 taza condensada (110 g)", "1/2 tazza condensata (110 g)", "80", {
-      servingsEn: "About 2.5 servings",
-      servingsEs: "Aprox. 2.5 porciones",
-      servingsIt: "Circa 2.5 porzioni",
-      protein: "2g",
-      fat: "0g",
-      carbs: "17g",
-      sodium: "150mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-condensed-tomato-soup-10oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Condensed Tomato Soup, 10 oz pouch, from the Food Life Balanced catalog, page 35.",
+        width: 337,
+        height: 574,
+        caption: loc("10 oz pouch", "Sobre de 10 oz", "Busta da 10 oz"),
+      },
+    ],
   },
   {
     slug: "condensed-vegetable-soup",
@@ -485,15 +555,15 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/vegetable-soup.jpg",
     details: [flb, loc("10 oz pouch", "Sobre de 10 oz", "Busta da 10 oz"), shelf4, dairyFree],
-    nutrition: nf("1/2 cup condensed (102g)", "1/2 taza condensada (102 g)", "1/2 tazza condensata (102 g)", "60", {
-      servingsEn: "About 2.5 servings",
-      servingsEs: "Aprox. 2.5 porciones",
-      servingsIt: "Circa 2.5 porzioni",
-      protein: "2g",
-      fat: "0g",
-      carbs: "11g",
-      sodium: "135mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-condensed-vegetable-soup-10oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Condensed Vegetable Soup, 10 oz pouch, from the Food Life Balanced catalog, page 36.",
+        width: 349,
+        height: 574,
+        caption: loc("10 oz pouch", "Sobre de 10 oz", "Busta da 10 oz"),
+      },
+    ],
   },
   {
     slug: "rustic-beef-stew",
@@ -505,12 +575,15 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/rustic-beef-stew.jpg",
     details: [flbPlus, loc("14 oz pouch", "Sobre de 14 oz", "Busta da 14 oz"), shelf4, dairyFree, glutenFree],
-    nutrition: nf("1 pouch (397g)", "1 sobre (397 g)", "1 busta (397 g)", "580", {
-      protein: "48g",
-      fat: "19g",
-      carbs: "57g",
-      sodium: "590mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-rustic-beef-stew-14oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Rustic Beef Stew with Vegetables, 14 oz pouch, from the Food Life Balanced catalog, page 37.",
+        width: 254,
+        height: 579,
+        caption: loc("14 oz pouch", "Sobre de 14 oz", "Busta da 14 oz"),
+      },
+    ],
   },
   {
     slug: "savory-breakfast-hash",
@@ -522,12 +595,15 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/savory-breakfast-hash.jpg",
     details: [flbPlus, loc("14 oz pouch", "Sobre de 14 oz", "Busta da 14 oz"), shelf4, glutenFree],
-    nutrition: nf("1 pouch (397g)", "1 sobre (397 g)", "1 busta (397 g)", "500", {
-      protein: "21g",
-      fat: "24g",
-      carbs: "60g",
-      sodium: "550mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-savory-breakfast-hash-14oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Savory Breakfast Hash, 14 oz pouch, from the Food Life Balanced catalog, page 38.",
+        width: 254,
+        height: 578,
+        caption: loc("14 oz pouch", "Sobre de 14 oz", "Busta da 14 oz"),
+      },
+    ],
   },
   {
     slug: "mediterranean-chicken-mushroom-orzo",
@@ -539,12 +615,15 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/mediterranean-chicken-orzo.jpg",
     details: [flbPlus, loc("14 oz pouch", "Sobre de 14 oz", "Busta da 14 oz"), shelf4],
-    nutrition: nf("1 pouch (397g)", "1 sobre (397 g)", "1 busta (397 g)", "510", {
-      protein: "38g",
-      fat: "18g",
-      carbs: "49g",
-      sodium: "590mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-mediterranean-chicken-mushroom-orzo-14oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Mediterranean Chicken Mushroom Orzo, 14 oz pouch, from the Food Life Balanced catalog, page 39.",
+        width: 253,
+        height: 576,
+        caption: loc("14 oz pouch", "Sobre de 14 oz", "Busta da 14 oz"),
+      },
+    ],
   },
   {
     slug: "chicken-sausage-quinoa",
@@ -556,12 +635,15 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
     ),
     image: "/products/ameriqual/chicken-sausage-quinoa.jpg",
     details: [flbPlus, loc("14 oz pouch", "Sobre de 14 oz", "Busta da 14 oz"), shelf4, glutenFree],
-    nutrition: nf("1 pouch (397g)", "1 sobre (397 g)", "1 busta (397 g)", "540", {
-      protein: "23g",
-      fat: "26g",
-      carbs: "54g",
-      sodium: "500mg",
-    }),
+    nutritionLabels: [
+      {
+        src: "/products/ameriqual/flb-chicken-sausage-quinoa-14oz-nutrition.webp",
+        alt: "Complete Nutrition Facts for Chicken Sausage & Quinoa, 14 oz pouch, from the Food Life Balanced catalog, page 40.",
+        width: 254,
+        height: 581,
+        caption: loc("14 oz pouch", "Sobre de 14 oz", "Busta da 14 oz"),
+      },
+    ],
   },
   {
     slug: "beef-noodles-tray",

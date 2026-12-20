@@ -176,6 +176,10 @@ function toCardView(view: ProductView, locale: Locale): ProductCardView {
     description: t(locale, product.description),
     nutrition: product.nutrition ? localizeNutrition(product.nutrition, locale) : undefined,
     nutritionLabel: product.nutritionLabel,
+    nutritionLabels: product.nutritionLabels?.map((label) => ({
+      ...label,
+      caption: t(locale, label.caption),
+    })),
     cardPlace: product.coverImage ? { kind: "contain" } : placement(product, 0.86),
     detailPlace: placement(product, 0.8),
   };

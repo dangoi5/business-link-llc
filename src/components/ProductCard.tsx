@@ -46,6 +46,7 @@ export type ProductCardView = {
   description: string;
   nutrition?: LocalizedNutrition;
   nutritionLabel?: { src: string; alt: string };
+  nutritionLabels?: { src: string; alt: string; width: number; height: number; caption: string }[];
   cardPlace: Placement;
   detailPlace: Placement;
 };
@@ -240,13 +241,20 @@ function ProductCard({ view, locale }: { view: ProductCardView; locale: Locale }
 /** The contents of the details window: photo, product information and nutrition facts. */
 function ProductDetail({ view, locale }: { view: ProductCardView; locale: Locale }) {
   const { nutrition, nutritionLabel } = view;
+  const labels = view.nutritionLabels ?? (nutritionLabel ? [{
+    ...nutritionLabel,
+    width: 334,
+    height: 677,
+    caption: undefined,
+  }] : []);
+  const hasNutrition = labels.length > 0 || nutrition;
   const inquireHref = `${localizedHref(locale, "/contact")}?product=${encodeURIComponent(view.name)}`;
   const greyChips = [view.logo ? view.textBrand : undefined, view.size].filter(Boolean) as string[];
 
   return (
     <div
       className={`grid lg:h-[min(88dvh,760px)] ${
-        nutritionLabel || nutrition
+        hasNutrition
           ? "lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)_19rem]"
           : "lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]"
       }`}
@@ -330,19 +338,24 @@ function ProductDetail({ view, locale }: { view: ProductCardView; locale: Locale
         </div>
       </div>
 
-      {nutritionLabel || nutrition ? (
-        <div className="border-t border-line bg-white p-5 pb-8 sm:p-8 lg:overflow-y-auto lg:border-t-0 lg:border-l lg:px-6 lg:pt-20">
-          {nutritionLabel ? (
-            <Image
-              src={nutritionLabel.src}
-              alt={nutritionLabel.alt}
-              lang="en"
-              width={334}
-              height={677}
-              className="mx-auto h-auto w-full max-w-[334px]"
-              unoptimized
-            />
-          ) : nutrition ? <NutritionLabel nutrition={nutrition} locale={locale} /> : null}
+      {hasNutrition ? (
+        <div className="space-y-8 border-t border-line bg-white p-5 pb-8 sm:p-8 lg:overflow-y-auto lg:border-t-0 lg:border-l lg:px-6 lg:pt-20">
+          {labels.length > 0 ? labels.map((label) => (
+            <figure key={label.src}>
+              {label.caption ? (
+                <figcaption className="mb-3 text-sm font-semibold text-ink">{label.caption}</figcaption>
+              ) : null}
+              <Image
+                src={label.src}
+                alt={label.alt}
+                lang="en"
+                width={label.width}
+                height={label.height}
+                className="mx-auto h-auto w-full max-w-[334px]"
+                unoptimized
+              />
+            </figure>
+          )) : nutrition ? <NutritionLabel nutrition={nutrition} locale={locale} /> : null}
         </div>
       ) : null}
     </div>
