@@ -32,11 +32,16 @@ function nf(
 const flb = loc("Food Life Balanced", "Food Life Balanced", "Food Life Balanced");
 const flbPlus = loc("Food Life Balanced+", "Food Life Balanced+", "Food Life Balanced+");
 const shelf4 = loc("4-year shelf life", "Vida útil de 4 años", "Durata di conservazione di 4 anni");
+const shelf2 = loc("2-year shelf life", "Vida útil de 2 años", "Durata di conservazione di 2 anni");
 const dairyFree = loc("Dairy free", "Sin lácteos", "Senza latticini");
 const glutenFree = loc("Gluten free", "Sin gluten", "Senza glutine");
 const noMsg = loc("No MSG", "Sin glutamato", "Senza glutammato");
 const vegan = loc("Vegan", "Vegano", "Vegano");
 const easyTear = loc("Easy-tear pouch", "Sobre de fácil apertura", "Busta a strappo facile");
+const tray7 = loc("7 oz tray", "Bandeja de 7 oz", "Vassoio da 7 oz");
+const trays24 = loc("24 trays / case", "24 bandejas / caja", "24 vassoi / cartone");
+const microwaveTray = loc("Microwaveable tray", "Bandeja apta para microondas", "Vassoio per microonde");
+const noAddedSugars = loc("No added sugars", "Sin azúcares añadidos", "Senza zuccheri aggiunti");
 
 export const ameriqualShelfStableProducts: PortfolioProduct[] = [
   {
@@ -544,6 +549,126 @@ export const ameriqualShelfStableProducts: PortfolioProduct[] = [
       fat: "26g",
       carbs: "54g",
       sodium: "500mg",
+    }),
+  },
+  {
+    slug: "beef-noodles-tray",
+    name: loc("Beef & Noodles", "Res y fideos", "Manzo e noodles"),
+    description: loc(
+      "Fully cooked beef and noodles from Food Life Balanced, in a 7 oz microwaveable tray. Ready to heat, with a 2-year shelf life from production. Packed 24 trays per case.",
+      "Res y fideos cocidos de Food Life Balanced, en bandeja de 7 oz apta para microondas. Lista para calentar, con 2 años de vida útil desde la producción. 24 bandejas por caja.",
+      "Manzo e noodles cotti di Food Life Balanced, in vassoio da 7 oz per microonde. Pronto da riscaldare, con 2 anni di durata di conservazione dalla produzione. 24 vassoi per cartone.",
+    ),
+    image: "/products/ameriqual/flb-tray-beef-noodles.jpg",
+    details: [flb, tray7, trays24, shelf2, microwaveTray],
+    nutrition: nf("1 Tray (198g)", "1 bandeja (198 g)", "1 vassoio (198 g)", "260", {
+      servingsEn: "1 serving",
+      servingsEs: "1 porción",
+      servingsIt: "1 porzione",
+      protein: "15g",
+      fat: "8g",
+      carbs: "30g",
+      sodium: "460mg",
+    }),
+  },
+  {
+    slug: "jambalaya-tray",
+    name: loc("Jambalaya", "Jambalaya", "Jambalaya"),
+    description: loc(
+      "Creole-style chicken and brown rice with tomatoes and roasted peppers. Gluten free and dairy free, in a 7 oz microwaveable tray with a 2-year shelf life. Packed 24 trays per case.",
+      "Pollo estilo criollo y arroz integral con tomates y pimientos asados. Sin gluten y sin lácteos, en bandeja de 7 oz apta para microondas, con 2 años de vida útil. 24 bandejas por caja.",
+      "Pollo in stile creolo e riso integrale con pomodori e peperoni arrostiti. Senza glutine e senza latticini, in vassoio da 7 oz per microonde, con 2 anni di durata di conservazione. 24 vassoi per cartone.",
+    ),
+    image: "/products/ameriqual/flb-tray-jambalaya.jpg",
+    details: [flb, tray7, trays24, shelf2, microwaveTray, glutenFree, dairyFree],
+    nutrition: nf("1 Tray (198g)", "1 bandeja (198 g)", "1 vassoio (198 g)", "250", {
+      servingsEn: "1 serving",
+      servingsEs: "1 porción",
+      servingsIt: "1 porzione",
+      protein: "14g",
+      fat: "10g",
+      carbs: "23g",
+      sodium: "480mg",
+    }),
+  },
+  {
+    slug: "chana-masala-tray",
+    name: loc("Chana Masala", "Chana masala", "Chana masala"),
+    description: loc(
+      "Chickpeas in a savory tomato curry. Gluten free, dairy free and vegan, in a 7 oz microwaveable tray with a 2-year shelf life. Packed 24 trays per case.",
+      "Garbanzos en un curry de tomate sabroso. Sin gluten, sin lácteos y vegano, en bandeja de 7 oz apta para microondas, con 2 años de vida útil. 24 bandejas por caja.",
+      "Ceci in un curry di pomodoro saporito. Senza glutine, senza latticini e vegano, in vassoio da 7 oz per microonde, con 2 anni di durata di conservazione. 24 vassoi per cartone.",
+    ),
+    image: "/products/ameriqual/flb-tray-chana-masala.jpg",
+    details: [flb, tray7, trays24, shelf2, microwaveTray, glutenFree, dairyFree, vegan],
+    nutrition: nf("1 Tray (198g)", "1 bandeja (198 g)", "1 vassoio (198 g)", "270", {
+      servingsEn: "1 serving",
+      servingsEs: "1 porción",
+      servingsIt: "1 porzione",
+      protein: "15g",
+      fat: "8g",
+      carbs: "35g",
+      sodium: "450mg",
+    }),
+  },
+  {
+    slug: "chicken-wild-rice-tray",
+    name: loc("Chicken & Wild Rice", "Pollo y arroz salvaje", "Pollo e riso selvatico"),
+    description: loc(
+      "Fully cooked chicken and wild rice from Food Life Balanced. Gluten free and dairy free, in a 7 oz microwaveable tray with a 2-year shelf life. Packed 24 trays per case.",
+      "Pollo y arroz salvaje cocidos de Food Life Balanced. Sin gluten y sin lácteos, en bandeja de 7 oz apta para microondas, con 2 años de vida útil. 24 bandejas por caja.",
+      "Pollo e riso selvatico cotti di Food Life Balanced. Senza glutine e senza latticini, in vassoio da 7 oz per microonde, con 2 anni di durata di conservazione. 24 vassoi per cartone.",
+    ),
+    image: "/products/ameriqual/flb-tray-chicken-wild-rice.jpg",
+    details: [flb, tray7, trays24, shelf2, microwaveTray, glutenFree, dairyFree],
+    nutrition: nf("1 Tray (198g)", "1 bandeja (198 g)", "1 vassoio (198 g)", "250", {
+      servingsEn: "1 serving",
+      servingsEs: "1 porción",
+      servingsIt: "1 porzione",
+      protein: "15g",
+      fat: "5g",
+      carbs: "34g",
+      sodium: "410mg",
+    }),
+  },
+  {
+    slug: "homestyle-chicken-vegetables-tray",
+    name: loc("Homestyle Chicken & Vegetables", "Pollo casero con verduras", "Pollo casalingo con verdure"),
+    description: loc(
+      "Fully cooked homestyle chicken and vegetables. Dairy free, in a 7 oz microwaveable tray with a 2-year shelf life. Packed 24 trays per case.",
+      "Pollo casero con verduras, totalmente cocido. Sin lácteos, en bandeja de 7 oz apta para microondas, con 2 años de vida útil. 24 bandejas por caja.",
+      "Pollo casalingo con verdure, completamente cotto. Senza latticini, in vassoio da 7 oz per microonde, con 2 anni di durata di conservazione. 24 vassoi per cartone.",
+    ),
+    image: "/products/ameriqual/flb-tray-homestyle-chicken-vegetables.jpg",
+    details: [flb, tray7, trays24, shelf2, microwaveTray, dairyFree],
+    nutrition: nf("1 Tray (198g)", "1 bandeja (198 g)", "1 vassoio (198 g)", "260", {
+      servingsEn: "1 serving",
+      servingsEs: "1 porción",
+      servingsIt: "1 porzione",
+      protein: "15g",
+      fat: "10g",
+      carbs: "23g",
+      sodium: "450mg",
+    }),
+  },
+  {
+    slug: "chicken-pesto-pasta-tray",
+    name: loc("Chicken Pesto Pasta", "Pasta pesto con pollo", "Pasta al pesto con pollo"),
+    description: loc(
+      "Fully cooked chicken pesto pasta with no added sugars. Ready to heat in a 7 oz microwaveable tray, with a 2-year shelf life from production. Packed 24 trays per case.",
+      "Pasta pesto con pollo, totalmente cocida y sin azúcares añadidos. Lista para calentar en bandeja de 7 oz apta para microondas, con 2 años de vida útil desde la producción. 24 bandejas por caja.",
+      "Pasta al pesto con pollo, completamente cotta e senza zuccheri aggiunti. Pronta da riscaldare in vassoio da 7 oz per microonde, con 2 anni di durata di conservazione dalla produzione. 24 vassoi per cartone.",
+    ),
+    image: "/products/ameriqual/flb-tray-chicken-pesto-pasta.jpg",
+    details: [flb, tray7, trays24, shelf2, microwaveTray, noAddedSugars],
+    nutrition: nf("1 Tray (198g)", "1 bandeja (198 g)", "1 vassoio (198 g)", "260", {
+      servingsEn: "1 serving",
+      servingsEs: "1 porción",
+      servingsIt: "1 porzione",
+      protein: "15g",
+      fat: "10g",
+      carbs: "25g",
+      sodium: "460mg",
     }),
   },
   {

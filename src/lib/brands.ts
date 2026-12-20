@@ -339,6 +339,14 @@ export const representedBrands: Brand[] = [
         ),
       },
       {
+        label: loc("Microwaveable tray meals", "Comidas en bandeja para microondas", "Piatti in vassoio per microonde"),
+        detail: loc(
+          "Food Life Balanced 7 oz trays — Beef & Noodles, Jambalaya, Chana Masala, Chicken & Wild Rice, Homestyle Chicken & Vegetables, and Chicken Pesto Pasta. 2-year shelf life, 24 trays per case.",
+          "Bandejas Food Life Balanced de 7 oz: res y fideos, jambalaya, chana masala, pollo y arroz salvaje, pollo casero con verduras y pasta pesto con pollo. Vida útil de 2 años, 24 bandejas por caja.",
+          "Vassoi Food Life Balanced da 7 oz: manzo e noodles, jambalaya, chana masala, pollo e riso selvatico, pollo casalingo con verdure e pasta al pesto con pollo. Durata di conservazione di 2 anni, 24 vassoi per cartone.",
+        ),
+      },
+      {
         label: loc("Condensed soups", "Sopas condensadas", "Zuppe condensate"),
         detail: loc(
           "Chicken noodle, cream of mushroom, tomato, vegetable",
