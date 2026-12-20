@@ -1,6 +1,6 @@
 /**
  * Works out where each country's name goes on the world map at every zoom.
- * Runs on the server only, so none of this reaches the client bundle.
+ * Placement math stays on the server; the client only receives the finished labels.
  *
  * Markets are placed first, per zoom step: a name sits on its own country when
  * it can, and otherwise moves to nearby free space with a leader line back to

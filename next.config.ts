@@ -3,6 +3,10 @@ import { catalogCanonicals, siteUrl } from "./src/lib/site";
 
 const nextConfig: NextConfig = {
   images: {
+    // Product photos already change URL when the file changes (`?v=`), so a long
+    // TTL avoids repeat transformations without serving a stale image.
+    minimumCacheTTL: 2678400,
+    formats: ["image/webp"],
     localPatterns: [
       { pathname: "/products/**" },
       { pathname: "/**", search: "" },
@@ -35,6 +39,10 @@ const nextConfig: NextConfig = {
   },
   async headers() {
     return [
+      {
+        source: "/world-map.json",
+        headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
+      },
       {
         source: "/:path*",
         headers: [

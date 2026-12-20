@@ -537,6 +537,7 @@ export function MapViewport({
   label,
   variant,
   strings,
+  ready = true,
   children,
 }: {
   width: number;
@@ -544,6 +545,8 @@ export function MapViewport({
   label: string;
   variant: "dark" | "light";
   strings: { zoomIn: string; zoomOut: string; reset: string; hint: string };
+  /** False until country paths are in the SVG, so gestures bind to the real shapes. */
+  ready?: boolean;
   children: ReactNode;
 }) {
   const svgRef = useRef<SVGSVGElement>(null);
@@ -553,14 +556,14 @@ export function MapViewport({
 
   useEffect(() => {
     const svg = svgRef.current;
-    if (!svg) return;
+    if (!svg || !ready) return;
     const controller = createController(svg, width, height, setZoomState, setTip);
     controllerRef.current = controller;
     return () => {
       controller.destroy();
       controllerRef.current = null;
     };
-  }, [width, height]);
+  }, [width, height, ready]);
 
   const dark = variant === "dark";
 

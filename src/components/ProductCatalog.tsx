@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react";
 import { BottomSheet } from "@/components/BottomSheet";
+import { CardLink, type ProductCardView } from "@/components/ProductCard";
+import type { Locale } from "@/i18n/config";
 
 export type CatalogItem = {
   slug: string;
@@ -11,7 +13,7 @@ export type CatalogItem = {
   /** Size-range ids the product's pack sizes fall into. */
   sizes: string[];
   searchText: string;
-  card: ReactNode;
+  view: ProductCardView;
 };
 
 /** A category in the sidebar: a link to that category's page, not a filter. */
@@ -145,15 +147,17 @@ function CategoryNav({ links }: { links: CategoryLink[] }) {
 /**
  * Product catalog with a filter sidebar. Categories are links to their own pages;
  * within the current page, visitors narrow the products by search, brand and size.
- * Cards arrive server-rendered; this only decides which to show and in what order.
+ * Cards are rendered from serializable product data; this decides which to show and in what order.
  */
 export function ProductCatalog({
   items,
+  locale,
   categoryLinks,
   sizeOptions,
   labels,
 }: {
   items: CatalogItem[];
+  locale: Locale;
   categoryLinks: CategoryLink[];
   /** Every size range, in order; only those used on this page are shown. */
   sizeOptions: { id: string; label: string }[];
@@ -358,7 +362,9 @@ export function ProductCatalog({
         {visible.length > 0 ? (
           <div className="mt-5 grid grid-cols-2 gap-3 sm:gap-5 md:grid-cols-3 lg:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
             {visible.map((item) => (
-              <div key={item.slug}>{item.card}</div>
+              <div key={item.slug}>
+                <CardLink view={item.view} locale={locale} />
+              </div>
             ))}
           </div>
         ) : (

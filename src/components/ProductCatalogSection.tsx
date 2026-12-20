@@ -69,6 +69,7 @@ export async function ProductCatalogSection({
     <div id={CATALOG_ID} className="scroll-mt-24">
       <ProductCatalog
         items={items}
+        locale={locale}
         categoryLinks={categoryLinks}
         sizeOptions={sizeBuckets.map((bucket) => ({ id: bucket.id, label: t(locale, bucket.label) }))}
         labels={{
