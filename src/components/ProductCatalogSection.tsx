@@ -29,10 +29,12 @@ const CATALOG_ID = "catalog";
 export async function ProductCatalogSection({
   locale,
   category,
+  selection,
 }: {
   locale: Locale;
   /** Category slug; omit for the All products page. */
   category?: string;
+  selection?: CatalogProduct[];
 }) {
   const current = portfolioCategories.find((item) => item.slug === category);
   const products = uniqueProducts(current ? [current] : portfolioCategories);
@@ -45,6 +47,12 @@ export async function ProductCatalogSection({
     })),
     locale,
   );
+
+  // AmeriQual spans several product lines with separate brand checkboxes.
+  const selectedSlugs = new Set(selection?.map((product) => product.slug));
+  const initialBrands = [...new Set(items.flatMap(({ slug, brand }) =>
+    brand && selectedSlugs.has(slug) ? [brand] : [],
+  ))];
 
   const categoryLinks = [
     {
@@ -68,6 +76,8 @@ export async function ProductCatalogSection({
   return (
     <div id={CATALOG_ID} className="scroll-mt-24">
       <ProductCatalog
+        key={initialBrands.join("|")}
+        initialBrands={initialBrands}
         items={items}
         locale={locale}
         categoryLinks={categoryLinks}

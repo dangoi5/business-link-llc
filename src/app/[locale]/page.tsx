@@ -11,6 +11,7 @@ import { ui } from "@/i18n/ui";
 import { representedBrands } from "@/lib/brands";
 import {
   activeMarkets,
+  brandSelections,
   buyerServices,
   company,
   manufacturerServices,
@@ -59,9 +60,14 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       <section aria-label={t(locale, ui.home.brandsHeading)} className="border-y border-line bg-white">
         <div className="mx-auto flex max-w-7xl flex-col gap-6 px-5 py-8 md:px-8 lg:flex-row lg:items-center lg:gap-12">
           <p className="shrink-0 text-sm font-semibold text-ink">{t(locale, ui.home.brandsHeading)}</p>
-          <ul className="grid flex-1 grid-cols-2 items-center gap-x-8 gap-y-6 sm:grid-cols-5 sm:gap-x-6 lg:gap-x-8">
-            {logos.map((brand) => (
-              <li key={brand.slug} className="flex h-14 items-center justify-center">
+          <ul className="grid flex-1 grid-cols-2 items-center gap-x-8 gap-y-6 sm:grid-cols-6 sm:gap-x-6 lg:gap-x-8">
+            {logos.map((brand) => {
+              const href = brand.catalogHref?.startsWith("/portfolio/")
+                ? brand.catalogHref
+                : brandSelections.get(brand.slug)?.length
+                  ? `/products?brand=${brand.slug}#catalog`
+                  : undefined;
+              const logo = (
                 <Image
                   src={brand.logo as string}
                   alt={brand.name}
@@ -70,8 +76,26 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
                   className="h-full object-contain"
                   style={{ width: `${brand.logoWidth ?? 55}%` }}
                 />
-              </li>
-            ))}
+              );
+              return (
+                <li
+                  key={brand.slug}
+                  className={`flex h-14 items-center justify-center ${
+                    brand.slug === "ameriqual" ? "col-start-2 row-start-1" :
+                    brand.slug === "akhan" ? "col-start-2 row-start-2" : ""
+                  }`}
+                >
+                  {href ? (
+                    <Link
+                      href={localizedHref(locale, href)}
+                      className="flex size-full items-center justify-center rounded-md transition-colors hover:bg-surface focus-visible:outline-2 focus-visible:outline-brand"
+                    >
+                      {logo}
+                    </Link>
+                  ) : logo}
+                </li>
+              );
+            })}
           </ul>
         </div>
       </section>

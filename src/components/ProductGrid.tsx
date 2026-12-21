@@ -15,6 +15,7 @@ const BRAND_LOGOS: Record<string, string> = {
   "Akhan Makarna": "/brands/akhan-logo.png",
   "Chupa Chups": "/brands/chupa-chups-logo.png",
   "Fresh Elements": "/brands/fresh-elements-logo.png",
+  KingDuque: "/brands/kingduque.svg",
   Lasco: "/brands/lasco.png",
   "Quinoa Club": "/brands/quinoa-club-logo.png",
   "Star Grocery": "/brands/star-grocery-logo.png",
@@ -128,7 +129,8 @@ function placement(product: CatalogProduct, fill: number): Placement {
   const frame = imageFrames[product.image];
   if (!frame) return { kind: "cover" };
   const contentArea = frame.w * frame.h;
-  if (frame.bg !== null && contentArea >= 0.85) return { kind: "cover" };
+  const tallPack = frame.aspect < 0.8 && product.imageFit === "contain";
+  if (frame.bg !== null && contentArea >= 0.85 && !tallPack) return { kind: "cover" };
 
   // Scale the photo (in % of the square) so the product's box spans `fill` of its longer side.
   const width = fill / Math.max(frame.w, frame.h / frame.aspect);

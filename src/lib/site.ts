@@ -36,5 +36,6 @@ export const catalogCanonicals: Record<string, string> = {
   "quinoa-club-portfolio-en.pdf": "/en/portfolio",
   "quinoa-club-portfolio-es.pdf": "/es/portfolio",
   "food-life-balanced-2026.pdf": "/en/portfolio",
+  "food-life-balanced-trays.pdf": "/en/portfolio",
   "tronix-product-catalog-2026.pdf": "/en/portfolio",
 };

@@ -14,6 +14,7 @@ import { akhanProducts } from "@/lib/akhan-catalog";
 import { chupaChupsProducts } from "@/lib/chupa-chups-catalog";
 import { tronixSnackProducts } from "@/lib/tronix-catalog";
 import { starKistProducts } from "@/lib/starkist-catalog";
+import { kingDuqueProducts } from "@/lib/kingduque-catalog";
 
 
 export const company = {
@@ -470,7 +471,7 @@ export const portfolioCategories: PortfolioCategory[] = [
     products: [
       ...starGroceryFamilyCovers.filter((family) => family.slug !== "flint-hroom-snacks"),
       ...quinoaClubGroceryProducts,
-      ...freshElementsBrand.products.filter((product) => product.line === "rice"),
+      ...freshElementsBrand.products.filter((product) => product.line === "rice" || product.line === "beef-boss"),
       ...lascoGroceryProducts,
       ...akhanProducts,
     ],
@@ -492,12 +493,21 @@ export const portfolioCategories: PortfolioCategory[] = [
     products: [
       ...starGrocerySnackProducts,
       ...chupaChupsProducts,
+      ...kingDuqueProducts,
       ...quinoaClubSnackProducts,
       ...freshElementsBrand.products.filter((product) => product.line === "snacks"),
       ...tronixSnackProducts,
     ],
   },
 ];
+
+// Brands without a dedicated web catalog use the corresponding All Products filters.
+export const brandSelections = new Map<string, PortfolioProduct[]>([
+  ["ameriqual", [...ameriqualShelfStableProducts, ...ameriqualFoodserviceProducts]],
+  ["quinoa-club", [...quinoaClubGroceryProducts, ...quinoaClubSnackProducts]],
+  ["tronix", tronixSnackProducts],
+  ["kingduque", kingDuqueProducts],
+]);
 
 export function getCategoryBySlug(slug: string) {
   return portfolioCategories.find((category) => category.slug === slug);

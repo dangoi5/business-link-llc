@@ -87,6 +87,7 @@ export const freshElementsBrand = {
         "Riso basmati e jasmine — confezione da 4 sacchetti da 100 g e sacchetti da 1 kg",
       ),
     },
+    { id: "beef-boss", label: loc("Beef Boss", "Beef Boss", "Beef Boss") },
     { id: "condiments", label: loc("Condiments", "Condimentos", "Condimenti") },
   ] satisfies ProductLine[],
   products: [
@@ -285,6 +286,26 @@ export const freshElementsBrand = {
       ],
       imageFit: "cover" as const,
     },
+    {
+      slug: "beef-boss-jalapeno-pepper-jack",
+      line: "beef-boss",
+      name: loc(
+        "Beef Boss Jalapeño Pepper Jack Beef Patty",
+        "Hamburguesa de res Beef Boss con sabor a jalapeño y queso Pepper Jack",
+        "Hamburger di manzo Beef Boss al gusto di jalapeño e formaggio Pepper Jack",
+      ),
+      description: loc(
+        "A fully cooked, grilled beef patty with jalapeño pepper jack flavor, in a single 2.6 oz pouch.",
+        "Hamburguesa de res a la parrilla, totalmente cocida, con sabor a jalapeño y queso Pepper Jack. Sobre individual de 74 g.",
+        "Hamburger di manzo alla griglia, già cotto, al gusto di jalapeño e formaggio Pepper Jack. Busta singola da 74 g.",
+      ),
+      image: "/products/fresh-elements/beef-boss.jpg",
+      details: [
+        loc("2.6 oz (74 g)", "74 g (2,6 oz)", "74 g (2,6 oz)"),
+        loc("Fully cooked", "Totalmente cocida", "Già cotto"),
+      ],
+      imageFit: "contain" as const,
+    },
   ],
 };
 
@@ -394,6 +415,10 @@ export const representedBrands: Brand[] = [
     catalogHref: "/catalogs/food-life-balanced-2026.pdf",
     catalogLabel: loc("View catalog", "Ver catálogo", "Consulta il catalogo"),
     extraLinks: [
+      {
+        href: "/catalogs/food-life-balanced-trays.pdf",
+        label: loc("Food Life Balanced Trays (PDF)", "Bandejas Food Life Balanced (PDF)", "Vaschette Food Life Balanced (PDF)"),
+      },
       {
         href: "/portfolio/ameriqual-military",
         label: loc("Military & humanitarian rations", "Raciones militares y humanitarias", "Razioni militari e umanitarie"),
@@ -578,7 +603,7 @@ export const representedBrands: Brand[] = [
     slug: "lasco",
     name: "Lasco",
     logo: "/brands/lasco.png",
-    logoWidth: 42,
+    logoWidth: 60,
     note: loc(
       "Jamaican manufacturer. Lasco Food Drink in multiple flavors, plus instant chocolate drink mixes.",
       "Fabricante de Jamaica. Lasco Food Drink en varios sabores, más mezclas de chocolate instantáneo.",
@@ -741,5 +766,23 @@ export const representedBrands: Brand[] = [
     catalogHref: undefined,
     catalogLabel: loc("View full catalog", "Ver catálogo completo", "Consulta il catalogo completo"),
     photos: [],
+  },
+  {
+    slug: "geisha",
+    name: "Geisha",
+    logo: "/brands/geisha.png",
+    logoWidth: 80,
+  },
+  {
+    slug: "kingduque",
+    name: "KingDuque",
+    logo: "/brands/kingduque.svg",
+    note: loc(
+      "Chocolate-covered almonds, banana, coffee beans, orange and pineapple in 75 g and 200 g packs.",
+      "Almendras, banana, granos de café, naranja y piña con chocolate en paquetes de 75 g y 200 g.",
+      "Mandorle, banana, chicchi di caffè, arancia e ananas ricoperti di cioccolato in confezioni da 75 g e 200 g.",
+    ),
+    catalogHref: "/products?brand=kingduque#catalog",
+    catalogLabel: loc("View products", "Ver productos", "Vedi prodotti"),
   },
 ];

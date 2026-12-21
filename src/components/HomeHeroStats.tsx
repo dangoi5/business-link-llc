@@ -18,12 +18,13 @@ const button =
 /**
  * The reel, by product slug: at least one single-pack photo from every brand, ordered so
  * no brand sits beside itself. Star Grocery family slugs resolve to the family's first pack.
- * Camagüey has no products in the catalog yet; add it here once it does.
+ * Camagüey and Geisha have no products in the catalog yet.
  */
 const reelPicks = [
   "premium-white-chicken", // AmeriQual
   "palm-oil-blend", // Fresh Elements
   "khutorok-flour", // Star Grocery
+  "beef-boss-jalapeno-pepper-jack", // Fresh Elements
   "quinoa-club-grain", // Quinoa Club
   "lasco-chocolate-120g", // Lasco
   "starkist-chunk-light-water", // StarKist
@@ -31,6 +32,7 @@ const reelPicks = [
   "ready-ration", // AmeriQual
   "tronix-torti-chips-bbq", // Tronix
   "akhan-penne-rigate", // Akhan
+  "kingduque-coffee", // KingDuque
   "chupa-chups-popcorn-caramel", // Chupa Chups
   "premium-chicken-salad", // AmeriQual
   "do-it-all-spread", // Fresh Elements
@@ -83,6 +85,7 @@ export function HomeHeroStats({ locale }: { locale: Locale }) {
         key: slug,
         name: t(locale, pack.name),
         image: reelStagedPhotos[slug] ?? pack.image,
+        contain: !reelStagedPhotos[slug] && pack.imageFit === "contain",
         category: t(locale, entry.category.title),
         href: localizedHref(locale, `/portfolio/${entry.category.slug}`),
       },

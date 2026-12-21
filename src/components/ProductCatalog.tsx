@@ -150,12 +150,14 @@ function CategoryNav({ links }: { links: CategoryLink[] }) {
  * Cards are rendered from serializable product data; this decides which to show and in what order.
  */
 export function ProductCatalog({
+  initialBrands,
   items,
   locale,
   categoryLinks,
   sizeOptions,
   labels,
 }: {
+  initialBrands: string[];
   items: CatalogItem[];
   locale: Locale;
   categoryLinks: CategoryLink[];
@@ -164,7 +166,7 @@ export function ProductCatalog({
   labels: CatalogLabels;
 }) {
   const [query, setQuery] = useState("");
-  const [selectedBrands, setSelectedBrands] = useState<string[]>([]);
+  const [selectedBrands, setSelectedBrands] = useState(initialBrands);
   const [selectedSizes, setSelectedSizes] = useState<string[]>([]);
   const [sort, setSort] = useState<SortKey>("featured");
   const [sheetOpen, setSheetOpen] = useState(false);

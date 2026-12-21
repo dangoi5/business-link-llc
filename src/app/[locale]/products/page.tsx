@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ProductCatalogSection } from "@/components/ProductCatalogSection";
-import { PageHero } from "@/components/ui";
-import { isLocale, localeAlternates, type Locale } from "@/i18n/config";
+import { PageHero, TextLink } from "@/components/ui";
+import { isLocale, localeAlternates, localizedHref, type Locale } from "@/i18n/config";
+import { brandSelections } from "@/lib/content";
 import { t } from "@/i18n/t";
 import { ui } from "@/i18n/ui";
 
@@ -16,10 +17,12 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/products
   };
 }
 
-export default async function ProductsPage({ params }: PageProps<"/[locale]/products">) {
+export default async function ProductsPage({ params, searchParams }: PageProps<"/[locale]/products">) {
   const { locale: raw } = await params;
   if (!isLocale(raw)) notFound();
   const locale: Locale = raw;
+  const { brand } = await searchParams;
+  const selection = typeof brand === "string" ? brandSelections.get(brand) : undefined;
 
   return (
     <>
@@ -31,7 +34,12 @@ export default async function ProductsPage({ params }: PageProps<"/[locale]/prod
 
       <section className="bg-[#f6f4ef]">
         <div className="mx-auto max-w-[96rem] px-5 py-10 md:px-8 md:py-14">
-          <ProductCatalogSection locale={locale} />
+          {brand === "ameriqual" && (
+            <TextLink href={localizedHref(locale, "/portfolio/ameriqual-military")}>
+              {t(locale, ui.ameriqualMilitary.bannerTitle)}
+            </TextLink>
+          )}
+          <ProductCatalogSection locale={locale} selection={selection} />
         </div>
       </section>
     </>

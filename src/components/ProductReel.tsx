@@ -8,6 +8,7 @@ export type ReelItem = {
   key: string;
   name: string;
   image: string;
+  contain?: boolean;
   category: string;
   href: string;
 };
@@ -166,7 +167,7 @@ export function ProductReel({ items }: { items: ReelItem[] }) {
                       fill
                       draggable={false}
                       loading={copy === 0 && index < 10 ? "eager" : "lazy"}
-                      className="object-cover"
+                      className={item.contain ? "object-contain" : "object-cover"}
                       sizes="224px"
                     />
                   </span>

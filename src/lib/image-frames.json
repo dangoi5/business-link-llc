@@ -543,6 +543,14 @@
   "h": 1,
   "bg": "#ceb8a3"
  },
+ "/products/fresh-elements/beef-boss.jpg": {
+  "aspect": 0.6255,
+  "x": 0.005,
+  "y": 0.041,
+  "w": 0.9778,
+  "h": 0.9319,
+  "bg": "#d3cac5"
+ },
  "/products/fresh-elements/do-it-all-spread-tub-v2.jpg": {
   "aspect": 1,
   "x": 0,
@@ -702,6 +710,46 @@
   "w": 0.91,
   "h": 0.8333,
   "bg": null
+ },
+ "/products/kingduque/almond.jpg": {
+  "aspect": 1,
+  "x": 0.1075,
+  "y": 0.0825,
+  "w": 0.68,
+  "h": 0.87,
+  "bg": "#ffffff"
+ },
+ "/products/kingduque/banana.jpg": {
+  "aspect": 1,
+  "x": 0.1075,
+  "y": 0.0825,
+  "w": 0.68,
+  "h": 0.87,
+  "bg": "#ffffff"
+ },
+ "/products/kingduque/coffee.jpg": {
+  "aspect": 1,
+  "x": 0.1075,
+  "y": 0.0825,
+  "w": 0.68,
+  "h": 0.87,
+  "bg": "#ffffff"
+ },
+ "/products/kingduque/orange.jpg": {
+  "aspect": 1,
+  "x": 0.1075,
+  "y": 0.0825,
+  "w": 0.68,
+  "h": 0.87,
+  "bg": "#ffffff"
+ },
+ "/products/kingduque/pineapple.jpg": {
+  "aspect": 1,
+  "x": 0.1075,
+  "y": 0.0825,
+  "w": 0.68,
+  "h": 0.87,
+  "bg": "#ffffff"
  },
  "/products/lasco/instant-chocolate-mix-cans-6oz-12oz-20oz.jpg": {
   "aspect": 1,
