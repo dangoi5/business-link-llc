@@ -8,6 +8,16 @@ import { ui } from "@/i18n/ui";
 import { localizedHref, type Locale } from "@/i18n/config";
 import { representedBrands, type Brand } from "@/lib/brands";
 
+// Keep the portfolio order independent of the homepage logo grid.
+const portfolioOrder = [
+  "fresh-elements", "ameriqual", "akhan", "quinoa-club", "starkist",
+  "star-grocery", "chupa-chups", "tronix", "lasco", "camaguey", "kingduque",
+];
+const rank = new Map(portfolioOrder.map((slug, index) => [slug, index]));
+const portfolioBrands = [...representedBrands].sort(
+  (a, b) => (rank.get(a.slug) ?? rank.size) - (rank.get(b.slug) ?? rank.size),
+);
+
 function isPdfOrExternalCatalog(href: string) {
   return !href.startsWith("/") || href.startsWith("/catalogs/") || href.startsWith("//");
 }
@@ -213,7 +223,7 @@ export function BrandsWeRepresent({ locale }: { locale: Locale }) {
       </Reveal>
 
       <div className="mt-8 grid gap-3 md:grid-cols-2 md:gap-4">
-        {representedBrands.map((brand, index) => (
+        {portfolioBrands.map((brand, index) => (
           <Reveal key={brand.slug} delay={index * 35}>
             <BrandCard brand={brand} locale={locale} />
           </Reveal>

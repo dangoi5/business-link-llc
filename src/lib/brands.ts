@@ -768,12 +768,6 @@ export const representedBrands: Brand[] = [
     photos: [],
   },
   {
-    slug: "geisha",
-    name: "Geisha",
-    logo: "/brands/geisha.png",
-    logoWidth: 80,
-  },
-  {
     slug: "kingduque",
     name: "KingDuque",
     logo: "/brands/kingduque.svg",

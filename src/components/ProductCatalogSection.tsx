@@ -90,6 +90,7 @@ export async function ProductCatalogSection({
           brand: t(locale, c.brand),
           size: t(locale, c.size),
           productCount: t(locale, c.productCount),
+          oneProduct: t(locale, c.oneProduct),
           sort: t(locale, c.sort),
           sortFeatured: t(locale, c.sortFeatured),
           sortAz: t(locale, c.sortAz),
@@ -97,6 +98,7 @@ export async function ProductCatalogSection({
           noResults: t(locale, c.noResults),
           showFilters: t(locale, c.showFilters),
           showResults: t(locale, c.showResults),
+          showOneProduct: t(locale, c.showOneProduct),
         }}
       />
     </div>

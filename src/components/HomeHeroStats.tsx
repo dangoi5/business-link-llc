@@ -18,7 +18,7 @@ const button =
 /**
  * The reel, by product slug: at least one single-pack photo from every brand, ordered so
  * no brand sits beside itself. Star Grocery family slugs resolve to the family's first pack.
- * Camagüey and Geisha have no products in the catalog yet.
+ * Camagüey has no products in the catalog yet.
  */
 const reelPicks = [
   "premium-white-chicken", // AmeriQual

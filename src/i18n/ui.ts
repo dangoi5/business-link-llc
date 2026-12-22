@@ -511,6 +511,7 @@ export const ui = {
     size: loc("Size", "Tamaño", "Formato"),
     allProducts: loc("All products", "Todos los productos", "Tutti i prodotti"),
     productCount: loc("{count} products", "{count} productos", "{count} prodotti"),
+    oneProduct: loc("1 product", "1 producto", "1 prodotto"),
     sort: loc("Sort", "Ordenar", "Ordina"),
     sortFeatured: loc("Featured", "Destacados", "In evidenza"),
     sortAz: loc("Name A–Z", "Nombre A–Z", "Nome A–Z"),
@@ -522,6 +523,7 @@ export const ui = {
     ),
     showFilters: loc("Filters", "Filtros", "Filtri"),
     showResults: loc("Show {count} products", "Ver {count} productos", "Mostra {count} prodotti"),
+    showOneProduct: loc("Show 1 product", "Ver 1 producto", "Mostra 1 prodotto"),
   },
   categoryPage: {
     viewAllProducts: loc("View all products", "Ver todos los productos", "Vedi tutti i prodotti"),

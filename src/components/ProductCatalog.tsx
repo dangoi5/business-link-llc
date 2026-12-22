@@ -33,6 +33,7 @@ export type CatalogLabels = {
   size: string;
   /** Uses {count}. */
   productCount: string;
+  oneProduct: string;
   sort: string;
   sortFeatured: string;
   sortAz: string;
@@ -41,6 +42,7 @@ export type CatalogLabels = {
   showFilters: string;
   /** Uses {count}. Button that closes the filter sheet on phones. */
   showResults: string;
+  showOneProduct: string;
 };
 
 type SortKey = "featured" | "az" | "za";
@@ -219,6 +221,33 @@ export function ProductCatalog({
     setSelectedSizes([]);
   }
 
+  const searchField = (
+    <label className="relative block">
+      <span className="sr-only">{labels.search}</span>
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 20 20"
+        className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-slate/70"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+      >
+        <circle cx="9" cy="9" r="5.5" />
+        <path d="M13.5 13.5L17 17" />
+      </svg>
+      <input
+        type="search"
+        value={query}
+        onChange={(event) => setQuery(event.target.value)}
+        placeholder={labels.search}
+        enterKeyHint="search"
+        // 16px on phones keeps iOS from zooming the page when the field gains focus.
+        className="w-full rounded-xl border border-[#e3ddd1] bg-white py-2.5 pr-3 pl-10 text-base text-ink lg:text-[15px] outline-none placeholder:text-slate/60 focus:border-brand focus:ring-2 focus:ring-brand/20"
+      />
+    </label>
+  );
+
   // Desktop shows it as a card in the sidebar; phones show it bare inside the bottom sheet.
   const filterPanel = (inSheet: boolean) => (
     <div
@@ -236,32 +265,7 @@ export function ProductCatalog({
           </button>
         ) : null}
       </div>
-      <div className="border-t border-[#ede8df] px-5 py-4">
-        <label className="relative block">
-          <span className="sr-only">{labels.search}</span>
-          <svg
-            aria-hidden="true"
-            viewBox="0 0 20 20"
-            className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-slate/70"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.8"
-            strokeLinecap="round"
-          >
-            <circle cx="9" cy="9" r="5.5" />
-            <path d="M13.5 13.5L17 17" />
-          </svg>
-          <input
-            type="search"
-            value={query}
-            onChange={(event) => setQuery(event.target.value)}
-            placeholder={labels.search}
-            enterKeyHint="search"
-            // 16px on phones keeps iOS from zooming the page when the field gains focus.
-            className="w-full rounded-xl border border-[#e3ddd1] bg-white py-2.5 pr-3 pl-10 text-base text-ink lg:text-[15px] outline-none placeholder:text-slate/60 focus:border-brand focus:ring-2 focus:ring-brand/20"
-          />
-        </label>
-      </div>
+      {!inSheet && <div className="border-t border-[#ede8df] px-5 py-4">{searchField}</div>}
       <Section title={labels.category}>
         <CategoryNav links={categoryLinks} />
       </Section>
@@ -293,6 +297,7 @@ export function ProductCatalog({
       </aside>
 
       <div>
+        <div className="mb-4 lg:hidden">{searchField}</div>
         {/* Phones and tablets: categories stay one tap away above the products. */}
         <nav
           ref={chipsRef}
@@ -315,7 +320,7 @@ export function ProductCatalog({
 
         <div className="flex flex-wrap items-center justify-between gap-3">
           <p className="text-[15px] font-medium text-slate" aria-live="polite">
-            {labels.productCount.replace("{count}", String(visible.length))}
+            {visible.length === 1 ? labels.oneProduct : labels.productCount.replace("{count}", String(visible.length))}
           </p>
           <div className="flex items-center gap-2">
             <button
@@ -354,7 +359,7 @@ export function ProductCatalog({
               onClick={() => setSheetOpen(false)}
               className="w-full rounded-xl bg-brand px-4 py-3 text-[15px] font-semibold text-white transition select-none active:scale-[0.98]"
             >
-              {labels.showResults.replace("{count}", String(visible.length))}
+              {visible.length === 1 ? labels.showOneProduct : labels.showResults.replace("{count}", String(visible.length))}
             </button>
           }
         >
