@@ -299,7 +299,7 @@ export const freshElementsBrand = {
         "Hamburguesa de res a la parrilla, totalmente cocida, con sabor a jalapeño y queso Pepper Jack. Sobre individual de 74 g.",
         "Hamburger di manzo alla griglia, già cotto, al gusto di jalapeño e formaggio Pepper Jack. Busta singola da 74 g.",
       ),
-      image: "/products/fresh-elements/beef-boss.jpg",
+      image: "/products/fresh-elements/beef-boss.png",
       details: [
         loc("2.6 oz (74 g)", "74 g (2,6 oz)", "74 g (2,6 oz)"),
         loc("Fully cooked", "Totalmente cocida", "Già cotto"),

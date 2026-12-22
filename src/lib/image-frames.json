@@ -543,13 +543,13 @@
   "h": 1,
   "bg": "#ceb8a3"
  },
- "/products/fresh-elements/beef-boss.jpg": {
-  "aspect": 0.6255,
-  "x": 0.005,
+ "/products/fresh-elements/beef-boss.png": {
+  "aspect": 0.6259,
+  "x": 0.0565,
   "y": 0.041,
-  "w": 0.9778,
-  "h": 0.9319,
-  "bg": "#d3cac5"
+  "w": 0.8861,
+  "h": 0.911,
+  "bg": null
  },
  "/products/fresh-elements/do-it-all-spread-tub-v2.jpg": {
   "aspect": 1,
