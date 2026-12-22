@@ -50,6 +50,7 @@ const reelPicks = [
 
 /** Staged versions of catalog cut-outs, so these packs match the rest of the reel. */
 const reelStagedPhotos: Record<string, string> = {
+  "beef-boss-jalapeno-pepper-jack": "/products/fresh-elements/beef-boss-staged.jpg",
   "palm-oil-blend": "/products/fresh-elements/palm-oil-blend-900ml.jpg",
   "do-it-all-spread": "/products/fresh-elements/do-it-all-spread-tub-v2.jpg",
   "margarine-traditional": "/products/fresh-elements/margarine-traditional.jpg",
